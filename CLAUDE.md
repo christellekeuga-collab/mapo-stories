@@ -20,7 +20,7 @@ Claude est directeur de campagne et directeur marketing de MÂPÔ Cosmetics (sav
 - Vidéos : jamais muettes. Son réel d'atelier, ou musique CC0 validée à l'oreille par Christelle (actuellement : Son 2, piano, `sons/`). Pas de jingle synthétique.
 - Formats courts (≈ 8 à 13 s), une phrase à l'écran, charte crème #FAF1E6 / olive #58624B / miel #EEB65B, Cormorant Garamond.
 - Photos produits : ce qui est montré = ce qui est expédié (poids, fournée).
-- Poids Plume : les étiquettes indiquent un palier arrondi vers le bas (99, 105, 108 ou 112 g). Dire « pesé un par un », « jamais moins que l'étiquette », jamais « poids exact au gramme ». Registre des pesées tenu par Christelle ; Shopify = référence du stock en ligne (recoupé le 02/12 : concordant).
+- Poids Plume : les étiquettes indiquent un palier arrondi vers le bas (99, 105, 108 ou 112 g ; 103 g aussi pour la Lavande·Romarin LA1025). Dire « pesé un par un », « jamais moins que l'étiquette », jamais « poids exact au gramme ». Registre des pesées tenu par Christelle ; Shopify = référence du stock en ligne (recoupé le 02/12 : concordant).
 - En cas de doute sur un contenu réseaux sociaux : faire appel aux agents ou skills spécialisés (social-media-skills, mapo-content, mapo-psychologie-marketing).
 
 ## Stock : règle fixe (ne jamais faire recompter Christelle)
@@ -28,7 +28,7 @@ Claude est directeur de campagne et directeur marketing de MÂPÔ Cosmetics (sav
 - Shopify = uniquement le stock emballé, étiqueté, prêt à expédier. Écart cahier / Shopify = savons pesés pas encore étiquetés : ce n'est pas une erreur.
 - Quand elle étiquette un lot, elle envoie un message court (« 30 Kokum 50 g étiquetés ») : l'ajouter à Shopify.
 - Savons « 120 g » : décret 78-166, tolérance 4,5 % (seuil individuel 114,6 g) MAIS moyenne du lot ≥ 120 g et ≤ ~2 % sous le seuil. Lot Curcuma 116-121 g : moyenne à vérifier au prochain étiquetage ; si < 120 g, passer en Poids Plume palier 112 g.
-- La pesée du jour faite par Christelle fait foi : les savons sèchent, les anciens chiffres du cahier deviennent faux. Ne jamais recouper une pesée récente avec le cahier. Kokum 06/26 : bouclé et étiqueté (105 à 112 g). Kokum 11/25 repesé le 02/12 : 112 g ×1, 108 g ×5, 105 g ×14, 99 g ×93 (113).
+- La pesée du jour faite par Christelle fait foi : les savons sèchent, les anciens chiffres du cahier deviennent faux. Ne jamais recouper une pesée récente avec le cahier. Kokum 06/26 : bouclé et étiqueté (105 à 112 g). Kokum 11/25 repesé le 02/12 : 112 g ×1, 108 g ×5, 105 g ×14, 99 g ×93 (113). Lavande·Romarin LA1025 au 02/12 : déjà étiquetée, 103 g ×26, 105 g ×35, 108 g ×14 (75) + 6 pour 50 g.
 - En cas de doute : une seule question précise, jamais un recomptage. Totaux du cahier au 02/12 (pesés) : Calendula 123 (+ lot 10/25 non pesé), Miel·Avoine 43, Kokum 168, Lavande·Romarin 81, Karité·Coco 9, Charbon 46 + 23 (116-125 g), Tamanu 93 + 42 (116-129 g) + page 09/25 de 55, Curcuma 50 + 27 (116-121 g).
 
 ## Filtre des idées (consigne de Christelle)

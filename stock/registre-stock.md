@@ -27,13 +27,18 @@ Sources : messages de Christelle du 02/12/2026 (tableau KO1025 ; « Kokum 06/26 
 - Savon Kokum 50 g : 90 · Savon Kokum 120 g : 9
 - Kokum utilisés dans les coffrets déjà assemblés : 18 Coffret Douceur + 20 Coffret Peau nette = 38 (1 Kokum chacun)
 
-## Lavande · Romarin — consigné le 02/12/2026
+## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
+
+Correction : les chiffres d'abord consignés (105 g ×14, 99 g ×61, « étiquettes à imprimer ») étaient faux. Ce sont des savons **déjà étiquetés**, aucune étiquette à imprimer.
 
 | Lot | Format | Palier étiquette | Nombre | Statut au 02/12 |
 |---|---|---|---|---|
-| LA1025 (10/25) | Poids Plume | 105 g | 14 | Repesé le 02/12, étiquettes à imprimer |
-| LA1025 (10/25) | Poids Plume | 99 g | 61 | Repesé le 02/12, étiquettes à imprimer |
+| LA1025 (10/25) | Poids Plume | 103 g | 26 | Étiqueté |
+| LA1025 (10/25) | Poids Plume | 105 g | 35 | Étiqueté |
+| LA1025 (10/25) | Poids Plume | 108 g | 14 | Étiqueté |
 | LA1025 (10/25) | 50 g (à recouper) | — | 6 | Mis de côté pour faire des 50 g |
-| **LA1025 total** | | | **75 à étiqueter + 6 pour 50 g = 81** | |
+| **LA1025 total** | | | **75 étiquetés + 6 pour 50 g = 81** | |
 
-Source : message de Christelle du 02/12/2026. Aucune variante Lavande · Romarin n'existe encore dans Shopify : mise en ligne à valider par Christelle une fois étiqueté.
+Source : message de Christelle du 02/12/2026.
+Palier 103 g : propre à ce lot (les autres gammes : 99, 105, 108, 112 g). Conforme (étiquette sous le poids réel).
+Shopify au 02/12 : variante Poids Plume « Lavande · Romarin » (PP-LAV) à **0**. Les 75 étiquetés ne sont pas encore en vente : mise en stock à valider par Christelle.
