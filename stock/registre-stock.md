@@ -41,4 +41,4 @@ Correction : les chiffres d'abord consignés (105 g ×14, 99 g ×61, « étiquet
 
 Source : message de Christelle du 02/12/2026.
 Palier 103 g : propre à ce lot (les autres gammes : 99, 105, 108, 112 g). Conforme (étiquette sous le poids réel).
-Shopify au 02/12 : variante Poids Plume « Lavande · Romarin » (PP-LAV) à **0**. Les 75 étiquetés ne sont pas encore en vente : mise en stock à valider par Christelle.
+Shopify : variante Poids Plume « Lavande · Romarin » (PP-LAV) passée de 0 à **75** le 02/12/2026, sur validation de Christelle (« Oui, mets les 75 Lavande en vente »). Fiche Poids Plume : palier 103 g ajouté.
