@@ -27,6 +27,7 @@ Claude est directeur de campagne et directeur marketing de MÂPÔ Cosmetics (sav
 - Le cahier de pesées de Christelle (photos envoyées le 02/12) = seule référence des savons pesés. Ne jamais lui redemander un chiffre qui y figure.
 - Shopify = uniquement le stock emballé, étiqueté, prêt à expédier. Écart cahier / Shopify = savons pesés pas encore étiquetés : ce n'est pas une erreur.
 - Quand elle étiquette un lot, elle envoie un message court (« 30 Kokum 50 g étiquetés ») : l'ajouter à Shopify.
+- Savons « 120 g » : décret 78-166, tolérance 4,5 % (seuil individuel 114,6 g) MAIS moyenne du lot ≥ 120 g et ≤ ~2 % sous le seuil. Lot Curcuma 116-121 g : moyenne à vérifier au prochain étiquetage ; si < 120 g, passer en Poids Plume palier 112 g.
 - En cas de doute : une seule question précise, jamais un recomptage. Totaux du cahier au 02/12 (pesés) : Calendula 123 (+ lot 10/25 non pesé), Miel·Avoine 43, Kokum 168, Lavande·Romarin 81, Karité·Coco 9, Charbon 46 + 23 (116-125 g), Tamanu 93 + 42 (116-129 g) + page 09/25 de 55, Curcuma 50 + 27 (116-121 g).
 
 ## Filtre des idées (consigne de Christelle)
