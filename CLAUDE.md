@@ -23,6 +23,12 @@ Claude est directeur de campagne et directeur marketing de MÂPÔ Cosmetics (sav
 - Poids Plume : les étiquettes indiquent un palier arrondi vers le bas (99, 105, 108 ou 112 g). Dire « pesé un par un », « jamais moins que l'étiquette », jamais « poids exact au gramme ». Registre des pesées tenu par Christelle ; Shopify = référence du stock en ligne (recoupé le 02/12 : concordant).
 - En cas de doute sur un contenu réseaux sociaux : faire appel aux agents ou skills spécialisés (social-media-skills, mapo-content, mapo-psychologie-marketing).
 
+## Stock : règle fixe (ne jamais faire recompter Christelle)
+- Le cahier de pesées de Christelle (photos envoyées le 02/12) = seule référence des savons pesés. Ne jamais lui redemander un chiffre qui y figure.
+- Shopify = uniquement le stock emballé, étiqueté, prêt à expédier. Écart cahier / Shopify = savons pesés pas encore étiquetés : ce n'est pas une erreur.
+- Quand elle étiquette un lot, elle envoie un message court (« 30 Kokum 50 g étiquetés ») : l'ajouter à Shopify.
+- En cas de doute : une seule question précise, jamais un recomptage. Totaux du cahier au 02/12 (pesés) : Calendula 123 (+ lot 10/25 non pesé), Miel·Avoine 43, Kokum 168, Lavande·Romarin 81, Karité·Coco 9, Charbon 46 + 23 (116-125 g), Tamanu 93 + 42 (116-129 g) + page 09/25 de 55, Curcuma 50 + 27 (116-121 g).
+
 ## Filtre des idées (consigne de Christelle)
 Une nouvelle idée (de Christelle ou d'un autre outil) n'est pas appliquée d'office. Avant de l'adopter : rapporte-t-elle des ventes à court terme ou des abonnés durables ? combien coûte-t-elle en énergie à Christelle ? repose-t-elle sur des chiffres ? Sinon, dire « non, et pourquoi ». Priorité actuelle : panier abandonné (11 paniers / 1 commande en nov.), trafic via Reels, remise en vente du stock dormant.
 
