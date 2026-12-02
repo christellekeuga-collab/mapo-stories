@@ -23,6 +23,9 @@ Claude est directeur de campagne et directeur marketing de MÂPÔ Cosmetics (sav
 - Poids Plume : les étiquettes indiquent un palier arrondi vers le bas (99, 105, 108 ou 112 g). Dire « pesé un par un », « jamais moins que l'étiquette », jamais « poids exact au gramme ». Registre des pesées tenu par Christelle ; Shopify = référence du stock en ligne (recoupé le 02/12 : concordant).
 - En cas de doute sur un contenu réseaux sociaux : faire appel aux agents ou skills spécialisés (social-media-skills, mapo-content, mapo-psychologie-marketing).
 
+## Filtre des idées (consigne de Christelle)
+Une nouvelle idée (de Christelle ou d'un autre outil) n'est pas appliquée d'office. Avant de l'adopter : rapporte-t-elle des ventes à court terme ou des abonnés durables ? combien coûte-t-elle en énergie à Christelle ? repose-t-elle sur des chiffres ? Sinon, dire « non, et pourquoi ». Priorité actuelle : panier abandonné (11 paniers / 1 commande en nov.), trafic via Reels, remise en vente du stock dormant.
+
 ## Fonctionnement
 - Publication automatique via Metricool (Instagram : Reels, Stories ; TikTok : vidéos, carrousels). Médias hébergés dans ce dépôt public (`reels/`, `stories/`, `tiktok/`, `photos/`).
 - Christelle valide : nouveaux prix, mises en ligne Shopify, offres. Elle publie elle-même les Stories avec sticker lien.
