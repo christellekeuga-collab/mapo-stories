@@ -20,6 +20,7 @@ Claude est directeur de campagne et directeur marketing de MÂPÔ Cosmetics (sav
 - Vidéos : jamais muettes. Son réel d'atelier, ou musique CC0 validée à l'oreille par Christelle (actuellement : Son 2, piano, `sons/`). Pas de jingle synthétique.
 - Formats courts (≈ 8 à 13 s), une phrase à l'écran, charte crème #FAF1E6 / olive #58624B / miel #EEB65B, Cormorant Garamond.
 - Photos produits : ce qui est montré = ce qui est expédié (poids, fournée).
+- Poids Plume : les étiquettes indiquent un palier arrondi vers le bas (99, 105, 108 ou 112 g). Dire « pesé un par un », « jamais moins que l'étiquette », jamais « poids exact au gramme ». Registre des pesées tenu par Christelle ; Shopify = référence du stock en ligne (recoupé le 02/12 : concordant).
 - En cas de doute sur un contenu réseaux sociaux : faire appel aux agents ou skills spécialisés (social-media-skills, mapo-content, mapo-psychologie-marketing).
 
 ## Fonctionnement
