@@ -42,6 +42,21 @@ Hors stock : 1 savon KO1025 (lu à 99 g) mis de côté.
 Ce total inclut tous les savons, sans déduire les coffrets : les coffrets seront recomposés à partir du stock total, une fois toutes les gammes figées.
 On n'y revient plus.
 
+## Calendula
+
+### ✅ CALENDULA — STOCK FIGÉ le 04/12/2026 (validé par Christelle : « Oui », stock complet, aucun autre lot)
+
+| Palier | CA0526 (05/26) | CA1225 (12/25, pesée du 03/12) | Total |
+|---|---|---|---|
+| 112 g | 19 | 0 | 19 |
+| 108 g | 25 | 40 | 65 |
+| 105 g | 0 | 27 | 27 |
+| 99 g | 7 | 2 | 9 |
+| **Total Poids Plume** | **51** | **69** | **120** |
+
+Calendula 50 g : 13 (05/26) + 16 (12/25) = **29**.
+Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
 
 Correction : les chiffres d'abord consignés (105 g ×14, 99 g ×61, « étiquettes à imprimer ») étaient faux. Ce sont des savons **déjà étiquetés**, aucune étiquette à imprimer.
