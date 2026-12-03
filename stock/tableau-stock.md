@@ -1,7 +1,7 @@
 # Stock MÂPÔ figé — 04/12/2026
 
 Les 8 gammes sont figées avec Christelle, une par une. Les chiffres viennent de ses étiquettes et de ses messages. Le détail et les dates sont dans `registre-stock.md`.
-Ces totaux comptent tous les savons, coffrets déjà assemblés compris. Les coffrets seront recomposés à partir de ce stock.
+Aucun coffret n'est assemblé (Christelle, 04/12) : tous ces savons sont à l'unité. Les coffrets seront composés à partir de ce stock.
 
 | Gamme | Poids Plume (par étiquette) | Total Poids Plume | Savons lourds | 50 g |
 |---|---|---|---|---|

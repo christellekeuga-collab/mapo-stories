@@ -1,5 +1,7 @@
 # Registre de stock MÂPÔ — chiffres donnés par Christelle
 
+Aucun coffret n'est physiquement assemblé (Christelle, 04/12/2026) : tout le stock est à l'unité.
+
 Règle : seuls les chiffres donnés par Christelle sont consignés ici, tels quels, avec leur date et leur statut.
 La pesée du jour fait foi. Aucun chiffre n'est déduit, recalculé ou interprété.
 Shopify ne reçoit que le stock **emballé et étiqueté**.
@@ -25,7 +27,7 @@ Sources : messages de Christelle du 02/12/2026 (tableau KO1025 ; « Kokum 06/26 
 ### Shopify au 02/12 (pour comparaison, non modifié)
 - Savon Poids Plume, variante Kokum : **18**. (Erreur du 03/12 : passé à 131 alors que les 113 KO1025 ne sont pas étiquetés ; remis à 18 le même soir. Les 113 seront ajoutés quand Christelle confirmera l’étiquetage, étiquettes attendues le 08/12.)
 - Savon Kokum 50 g : 90 · Savon Kokum 120 g : 9
-- Kokum utilisés dans les coffrets déjà assemblés : 18 Coffret Douceur + 20 Coffret Peau nette = 38 (1 Kokum chacun)
+- ~~Kokum utilisés dans les coffrets déjà assemblés : 38~~ FAUX : aucun coffret n'est assemblé (Christelle, 04/12).
 
 ### ✅ KOKUM POIDS PLUME — STOCK FIGÉ le 03/12/2026 (validé par Christelle : « Oui »)
 
@@ -39,7 +41,7 @@ Sources : messages de Christelle du 02/12/2026 (tableau KO1025 ; « Kokum 06/26 
 
 Hors stock : 1 savon KO1025 (lu à 99 g) mis de côté.
 **Pas de Kokum 120 g** (Christelle, 03/12/2026). Shopify : Kokum 120 g (SAV-KOKUM-120) et Duo choix Kokum (DUO-CHOIX-KOKUM) passés de 9 à 0 le 03/12, sur son « Oui ».
-Ce total inclut tous les savons, sans déduire les coffrets : les coffrets seront recomposés à partir du stock total, une fois toutes les gammes figées.
+Ce total inclut tous les savons, aucun coffret n'est assemblé : les coffrets seront recomposés à partir du stock total, une fois toutes les gammes figées.
 On n'y revient plus.
 
 ## Calendula
@@ -56,7 +58,7 @@ On n'y revient plus.
 
 Calendula 50 g : 13 (05/26) + 16 (12/25) = **29**.
 Shopify corrigé le 04/12 sur le « Oui » de Christelle : Calendula 120 g 9 → 0 ; Duo choix Calendula 9 → 0 ; Calendula 50 g (fiche active) 60 → 29. Fiche archivée « Savon Calendula & Camomille (50g) » non touchée.
-Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+Le total inclut tous les savons, aucun coffret n'est assemblé. On n'y revient plus.
 
 ### ✅ LAVANDE · ROMARIN — STOCK FIGÉ le 04/12/2026 (validé par Christelle : « Oui pour lavande », stock complet)
 
@@ -82,7 +84,7 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 | **Total** | **43** |
 
 Tous étiquetés (depuis le 26/11). Le total correspond au cahier (43). Palier 116 g : propre à ce lot.
-Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+Le total inclut tous les savons, aucun coffret n'est assemblé. On n'y revient plus.
 
 ## Karité · Coco
 
@@ -96,7 +98,7 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 | **Total** | **10** |
 
 Tous étiquetés. (Le cahier du 02/12 indiquait 9 ; le comptage des étiquettes du 04/12 fait foi.)
-Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+Le total inclut tous les savons, aucun coffret n'est assemblé. On n'y revient plus.
 
 ## Charbon
 
@@ -108,7 +110,7 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 | Savons lourds (cahier du 02/12) | entre 116 et 125 g | 23 |
 | **Total Charbon** | | **69** |
 
-Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+Le total inclut tous les savons, aucun coffret n'est assemblé. On n'y revient plus.
 
 ## Tamanu
 
@@ -124,7 +126,7 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 | **Total** | **130** |
 
 Tous étiquetés. Palier 100 g : propre à ce lot. Shopify corrigé le 04/12 sur le « Oui » de Christelle : Tamanu 120 g et Duo choix Tamanu 41 → 40. Les pages du cahier (55, 40, 93, 42) ne sont pas utilisées : seul ce comptage des étiquettes fait foi.
-Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+Le total inclut tous les savons, aucun coffret n'est assemblé. On n'y revient plus.
 
 ## Curcuma
 
@@ -137,7 +139,7 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 | 120 g | 21 |
 | **Total** | **64** |
 
-Tous étiquetés. Seul ce comptage des étiquettes fait foi. Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+Tous étiquetés. Seul ce comptage des étiquettes fait foi. Le total inclut tous les savons, aucun coffret n'est assemblé. On n'y revient plus.
 
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
 
