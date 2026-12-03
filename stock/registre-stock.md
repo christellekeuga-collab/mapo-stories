@@ -8,12 +8,12 @@ Shopify ne reçoit que le stock **emballé et étiqueté**.
 
 | Lot | Format | Palier étiquette | Nombre | Statut au 02/12 |
 |---|---|---|---|---|
-| KO1025 (11/25) | Poids Plume | 112 g | 1 | Repesé le 02/12, étiquettes à imprimer |
-| KO1025 (11/25) | Poids Plume | 108 g | 5 | Repesé le 02/12, étiquettes à imprimer |
-| KO1025 (11/25) | Poids Plume | 105 g | 14 | Repesé le 02/12, étiquettes à imprimer |
-| KO1025 (11/25) | Poids Plume | 99 g | 93 | Repesé le 02/12, étiquettes à imprimer |
+| KO1025 (11/25) | Poids Plume | 112 g | 1 | Étiqueté et emballé le 03/12, en vente |
+| KO1025 (11/25) | Poids Plume | 108 g | 5 | Étiqueté et emballé le 03/12, en vente |
+| KO1025 (11/25) | Poids Plume | 105 g | 14 | Étiqueté et emballé le 03/12, en vente |
+| KO1025 (11/25) | Poids Plume | 99 g | 93 | Étiqueté et emballé le 03/12, en vente |
 | KO1025 (11/25) | — | — | 1 | Mis de côté (lu à 99 g), hors vente |
-| **KO1025 total** | | | **113 à étiqueter + 1 de côté = 114 pesés** | |
+| **KO1025 total** | | | **113 étiquetés + 1 de côté = 114 pesés** | |
 | KO0626 (06/26) | Poids Plume | 105 g | 7 | Bouclé, étiqueté |
 | KO0626 (06/26) | Poids Plume | 108 g | 42 | Bouclé, étiqueté |
 | KO0626 (06/26) | Poids Plume | 112 g | 8 | Bouclé, étiqueté |
@@ -23,7 +23,7 @@ Shopify ne reçoit que le stock **emballé et étiqueté**.
 Sources : messages de Christelle du 02/12/2026 (tableau KO1025 ; « Kokum 06/26 : 57 savons (105 g ×7, 108 g ×42, 112 g ×8) » ; « Kokum 06/26, 50 g : 32 savons » ; « 114 savons pesés nus, dont 1 de côté »).
 
 ### Shopify au 02/12 (pour comparaison, non modifié)
-- Savon Poids Plume, variante Kokum : 18
+- Savon Poids Plume, variante Kokum : 18 → **131** le 03/12/2026 (+113 KO1025, message de Christelle « Kokum fini »)
 - Savon Kokum 50 g : 90 · Savon Kokum 120 g : 9
 - Kokum utilisés dans les coffrets déjà assemblés : 18 Coffret Douceur + 20 Coffret Peau nette = 38 (1 Kokum chacun)
 
