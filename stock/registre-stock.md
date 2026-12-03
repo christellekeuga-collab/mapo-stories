@@ -38,7 +38,7 @@ Sources : messages de Christelle du 02/12/2026 (tableau KO1025 ; « Kokum 06/26 
 | **Total** | **57** | **113** | **170** |
 
 Hors stock : 1 savon KO1025 (lu à 99 g) mis de côté.
-**Pas de Kokum 120 g** (Christelle, 03/12/2026).
+**Pas de Kokum 120 g** (Christelle, 03/12/2026). Shopify : Kokum 120 g (SAV-KOKUM-120) et Duo choix Kokum (DUO-CHOIX-KOKUM) passés de 9 à 0 le 03/12, sur son « Oui ».
 Ce total inclut tous les savons, sans déduire les coffrets : les coffrets seront recomposés à partir du stock total, une fois toutes les gammes figées.
 On n'y revient plus.
 
