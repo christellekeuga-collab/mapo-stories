@@ -27,6 +27,21 @@ Sources : messages de Christelle du 02/12/2026 (tableau KO1025 ; « Kokum 06/26 
 - Savon Kokum 50 g : 90 · Savon Kokum 120 g : 9
 - Kokum utilisés dans les coffrets déjà assemblés : 18 Coffret Douceur + 20 Coffret Peau nette = 38 (1 Kokum chacun)
 
+### ✅ KOKUM POIDS PLUME — STOCK FIGÉ le 03/12/2026 (validé par Christelle : « Oui »)
+
+| Palier | KO0626 (étiquetés) | KO1025 (emballés, étiquettes attendues le 08/12) | Total |
+|---|---|---|---|
+| 99 g | — | 93 | 93 |
+| 105 g | 7 | 14 | 21 |
+| 108 g | 42 | 5 | 47 |
+| 112 g | 8 | 1 | 9 |
+| **Total** | **57** | **113** | **170** |
+
+Hors stock : 1 savon KO1025 (lu à 99 g) mis de côté.
+**Pas de Kokum 120 g** (Christelle, 03/12/2026).
+Ce total inclut tous les savons, sans déduire les coffrets : les coffrets seront recomposés à partir du stock total, une fois toutes les gammes figées.
+On n'y revient plus.
+
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
 
 Correction : les chiffres d'abord consignés (105 g ×14, 99 g ×61, « étiquettes à imprimer ») étaient faux. Ce sont des savons **déjà étiquetés**, aucune étiquette à imprimer.
