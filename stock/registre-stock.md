@@ -58,6 +58,17 @@ Calendula 50 g : 13 (05/26) + 16 (12/25) = **29**.
 Shopify corrigé le 04/12 sur le « Oui » de Christelle : Calendula 120 g 9 → 0 ; Duo choix Calendula 9 → 0 ; Calendula 50 g (fiche active) 60 → 29. Fiche archivée « Savon Calendula & Camomille (50g) » non touchée.
 Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
 
+### ✅ LAVANDE · ROMARIN — STOCK FIGÉ le 04/12/2026 (validé par Christelle : « Oui pour lavande », stock complet)
+
+| Palier | LA1025 (étiquetés) |
+|---|---|
+| 103 g | 26 |
+| 105 g | 35 |
+| 108 g | 14 |
+| **Total Poids Plume** | **75** |
+
++ 6 savons mis de côté pour faire des 50 g. Total : 81. On n'y revient plus.
+
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
 
 Correction : les chiffres d'abord consignés (105 g ×14, 99 g ×61, « étiquettes à imprimer ») étaient faux. Ce sont des savons **déjà étiquetés**, aucune étiquette à imprimer.
