@@ -110,6 +110,22 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 
 Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
 
+## Tamanu
+
+### ✅ TAMANU — STOCK FIGÉ le 04/12/2026 (étiquettes collées, chiffres de Christelle, total 130 annoncé par elle)
+
+| Étiquette | Nombre |
+|---|---|
+| 100 g | 12 |
+| 105 g | 40 |
+| 108 g | 36 |
+| 112 g | 2 |
+| 120 g | 40 |
+| **Total** | **130** |
+
+Tous étiquetés. Palier 100 g : propre à ce lot. Les pages du cahier (55, 40, 93, 42) ne sont pas utilisées : seul ce comptage des étiquettes fait foi.
+Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
 
 Correction : les chiffres d'abord consignés (105 g ×14, 99 g ×61, « étiquettes à imprimer ») étaient faux. Ce sont des savons **déjà étiquetés**, aucune étiquette à imprimer.
