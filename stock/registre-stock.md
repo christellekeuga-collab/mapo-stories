@@ -84,6 +84,20 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 Tous étiquetés (depuis le 26/11). Le total correspond au cahier (43). Palier 116 g : propre à ce lot.
 Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
 
+## Karité · Coco
+
+### ✅ KARITÉ · COCO — STOCK FIGÉ le 04/12/2026 (étiquettes collées, chiffres de Christelle, stock complet)
+
+| Palier étiquette | KC1025 (10/25) |
+|---|---|
+| 105 g | 3 |
+| 108 g | 4 |
+| 112 g | 3 |
+| **Total** | **10** |
+
+Tous étiquetés. (Le cahier du 02/12 indiquait 9 ; le comptage des étiquettes du 04/12 fait foi.)
+Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
 
 Correction : les chiffres d'abord consignés (105 g ×14, 99 g ×61, « étiquettes à imprimer ») étaient faux. Ce sont des savons **déjà étiquetés**, aucune étiquette à imprimer.
