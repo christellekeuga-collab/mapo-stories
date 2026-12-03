@@ -123,7 +123,7 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 | 120 g | 40 |
 | **Total** | **130** |
 
-Tous étiquetés. Palier 100 g : propre à ce lot. Les pages du cahier (55, 40, 93, 42) ne sont pas utilisées : seul ce comptage des étiquettes fait foi.
+Tous étiquetés. Palier 100 g : propre à ce lot. Shopify corrigé le 04/12 sur le « Oui » de Christelle : Tamanu 120 g et Duo choix Tamanu 41 → 40. Les pages du cahier (55, 40, 93, 42) ne sont pas utilisées : seul ce comptage des étiquettes fait foi.
 Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
 
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
