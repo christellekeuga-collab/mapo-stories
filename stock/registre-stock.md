@@ -55,6 +55,7 @@ On n'y revient plus.
 | **Total Poids Plume** | **51** | **69** | **120** |
 
 Calendula 50 g : 13 (05/26) + 16 (12/25) = **29**.
+Shopify corrigé le 04/12 sur le « Oui » de Christelle : Calendula 120 g 9 → 0 ; Duo choix Calendula 9 → 0 ; Calendula 50 g (fiche active) 60 → 29. Fiche archivée « Savon Calendula & Camomille (50g) » non touchée.
 Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
 
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
