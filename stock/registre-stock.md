@@ -126,6 +126,19 @@ Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus
 Tous étiquetés. Palier 100 g : propre à ce lot. Shopify corrigé le 04/12 sur le « Oui » de Christelle : Tamanu 120 g et Duo choix Tamanu 41 → 40. Les pages du cahier (55, 40, 93, 42) ne sont pas utilisées : seul ce comptage des étiquettes fait foi.
 Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
 
+## Curcuma
+
+### ✅ CURCUMA — STOCK FIGÉ le 04/12/2026 (étiquettes collées, chiffres de Christelle, stock complet)
+
+| Étiquette | Nombre |
+|---|---|
+| 108 g | 16 |
+| 112 g | 27 |
+| 120 g | 21 |
+| **Total** | **64** |
+
+Tous étiquetés. Seul ce comptage des étiquettes fait foi. Le total inclut tous les savons, sans déduire les coffrets. On n'y revient plus.
+
 ## Lavande · Romarin — consigné le 02/12/2026 (corrigé le même jour)
 
 Correction : les chiffres d'abord consignés (105 g ×14, 99 g ×61, « étiquettes à imprimer ») étaient faux. Ce sont des savons **déjà étiquetés**, aucune étiquette à imprimer.
