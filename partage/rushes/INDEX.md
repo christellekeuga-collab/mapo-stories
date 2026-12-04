@@ -11,3 +11,8 @@
 | 04/12 | 2026-12-04_savons-blancs-pinceau.mov | plateau savons blancs, pinceau qui dépoussière (15 s) — reçu en double |
 | 04/12 | 2026-12-04_photo-savon-en-main.jpg | savon tampon MP tenu au-dessus du plateau, tablier |
 | 04/12 | 2026-12-04_photo-plateau-mains.jpg | plateau complet, mains gantées |
+| 04/12 | 2026-12-04_minis-presentation-un-par-un.mov | 3 minis en boîte kraft fenêtre posés un à un : Douceur, Éclat, Peau nette (15 s) — reçu en double |
+| 04/12 | 2026-12-04_minis-trio-main.mov | les 3 minis, main qui ajuste Peau nette (15 s) |
+| 04/12 | 2026-12-04_pesee-calendula.mov | Calendula posé sur balance Grifema (6 s) |
+| 04/12 | 2026-12-04_pesee-tamanu.mov | Tamanu sur balance (9 s) |
+| 04/12 | 2026-12-04_pesee-charbon.mov | Charbon sur balance (5 s) |
