@@ -16,3 +16,10 @@
 | 04/12 | 2026-12-04_pesee-calendula.mov | Calendula posé sur balance Grifema (6 s) |
 | 04/12 | 2026-12-04_pesee-tamanu.mov | Tamanu sur balance (9 s) |
 | 04/12 | 2026-12-04_pesee-charbon.mov | Charbon sur balance (5 s) |
+| 04/12 | minis-sachets-caisse-1/2/3 | caisse de mini savons en sachet, main qui range |
+| 04/12 | minis-sachets-tas(-main) | tas de mini savons en sachet sur la table |
+| 04/12 | soudeuse-1/2/3-gros-plan | fermeture des sachets à la soudeuse bleue |
+| 04/12 | sachets-table / sachets-paysage | sachets sur table (table reçu en double) |
+| 04/12 | emballage-kraft-1/2/3 | savon emballé à la main dans le kraft, gants noirs |
+| 04/12 | pesee-savon-bicolore / pesee-coupe-atelier | savon bicolore sur balance, atelier avec pains découpés |
+| 04/12 | (doublon) pinceau | déjà reçu |
