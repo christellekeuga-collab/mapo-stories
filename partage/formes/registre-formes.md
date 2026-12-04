@@ -11,4 +11,4 @@ Chaque gamme peut avoir des quantités et des formes différentes.
 
 Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vente des figurines comme pièces uniques numérotées ; macarons vendus en boîte fermée, pour adulte, avec la mention « ne se mange pas ».
 | 04/12 | macarons-mise-en-boite / boite-fermee | ? | CONTENANT proposé : boîte kraft carrée à fenêtre, papier de soie vert | ? macarons par boîte (8 ou 9 à l image) | — | Christelle : « cela pourrait aller dans ce type de contenant » |
-| 04/12 | hexagones-miel-pesee.mov | Miel·Avoine·Chèvre | hexagone, motif abeille ou nid-d'abeilles | ≈ 17 estimés (à confirmer) | 152,64 g au total ; ≈ 8,9 g pièce | la vidéo démarre à 81,64 g (≈ 9 pièces déjà posées) |
+| 04/12 | hexagones-miel-pesee.mov | Miel·Avoine·Chèvre | hexagone, motif abeille ou nid-d'abeilles | 17 (confirmé) | 152,64 g au total ; ≈ 8,98 g pièce | la vidéo démarre à 81,64 g (≈ 9 pièces déjà posées) |
