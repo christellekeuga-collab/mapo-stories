@@ -1,0 +1,12 @@
+# Registre des savons moulés (restes de pâte, par gamme)
+
+Mode : ENREGISTREMENT SEUL. Aucune décision avant que Christelle ait tout envoyé.
+Chaque gamme peut avoir des quantités et des formes différentes.
+
+| Date | Vidéo | Gamme | Forme | Quantité | Poids constaté | Remarque |
+|---|---|---|---|---|---|---|
+| 04/12 | savons-formes-enfants.mov | ? | figurines, hexagones, dômes (vue d'ensemble) | à compter | — | vue globale, toutes gammes mêlées |
+| 04/12 | pesee-macaron-1.mov | ? | macaron | 1 | 16,08 g | |
+| 04/12 | macarons-un-par-un-restauree.mp4 | ? | macaron | 8 | 130,56 g (le plus léger 15,66 g) | |
+
+Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vente des figurines comme pièces uniques numérotées ; macarons vendus en boîte fermée, pour adulte, avec la mention « ne se mange pas ».
