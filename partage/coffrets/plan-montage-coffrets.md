@@ -89,4 +89,34 @@ Monter chaque ligne autant de fois qu'indiqué (×).
 - Lavande 50 g : 10
 - Karité 50 g : 8
 - Miel 50 g : 4
-- Lot de Miel nid d'abeille non étiqueté (~105 g, hors stock Miel) : quantité à confirmer. Décision : NE PAS COUPER → sert à transformer des Surprise en Douceur.
+- Lot de Miel nid d'abeille non étiqueté (~105 g, hors stock Miel) : 28. NE PAS COUPER.
+
+## DÉCISION FINALE 04/12 (remplace les versions précédentes)
+
+Les grands coffrets ne changent pas (Douceur 14, Cocon 75, Peau nette 46, Surprise 35, mêmes lignes de montage).
+
+### Minis
+| Mini | Recette | Nombre |
+|---|---|---|
+| Douceur | Miel·Avoine + Kokum 50 g | **50** (29 + 21 avec le lot de Miel non étiqueté) |
+| Peau nette | Tamanu + Charbon 50 g | 44 |
+| Éclat | Curcuma + Calendula 50 g | 29 |
+
+### Savon 50 g offert dans chaque grand coffret
+| Grand coffret | Savon 50 g offert |
+|---|---|
+| Douceur (14) | Kokum ×10 · Miel ×4 (sans parfum) |
+| Cocon (75) | Kokum ×26 · Curcuma ×32 · Lavande ×9 · Karité ×8 |
+| Peau nette (46) | Tamanu ×17 · Charbon ×2 · Curcuma ×27 |
+| Surprise (35) | Curcuma ×34 · Lavande ×1 |
+
+Bilan 50 g : Kokum 86/86 · Calendula 29/29 · Tamanu 17/17 · Charbon 46/46 · Curcuma 93/93 · Lavande 10/10 · Karité 8/8 · Miel 4/4. Plus aucune découpe.
+
+### Savons vendus seuls (6,90 €) — table du marché du Nayou + boutique
+- Miel·Avoine nid d'abeille (lot non étiqueté) : 7
+- Lavande·Romarin Poids Plume (les 6 qui étaient réservés à la découpe) : 6
+
+### À faire avant montage
+Étiqueter et peser les 28 Miel du lot. Un Miel sous 105 g va en mini Douceur (le mini annonce « au moins 150 g »), jamais en vente seul sous l'étiquette.
+
+Chiffre d'affaires : grands 170 × 13,80 = 2 346,00 € · minis 123 × 9,90 = 1 217,70 € · seuls 13 × 6,90 = 89,70 € · **total 3 653,40 €**.
