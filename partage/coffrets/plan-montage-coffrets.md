@@ -84,3 +84,9 @@ Monter chaque ligne autant de fois qu'indiqué (×).
 | Calendula 105 g + Curcuma 112 g + Kokum 99 g | 316 g | 5 |
 | Calendula 112 g + Curcuma 105 g + Kokum 99 g | 316 g | 1 |
 | Curcuma 112 g + Karité·Coco 105 g + Kokum 99 g | 316 g | 1 |
+
+## Mise à jour 04/12 — stock 50 g complémentaire (déclaré par Christelle)
+- Lavande 50 g : 10
+- Karité 50 g : 8
+- Miel 50 g : 4
+- Lot de Miel nid d'abeille non étiqueté (~105 g, hors stock Miel) : quantité à confirmer. Décision : NE PAS COUPER → sert à transformer des Surprise en Douceur.
