@@ -10,3 +10,4 @@ Chaque gamme peut avoir des quantités et des formes différentes.
 | 04/12 | macarons-un-par-un-restauree.mp4 | ? | macaron | 8 | 130,56 g (le plus léger 15,66 g) | |
 
 Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vente des figurines comme pièces uniques numérotées ; macarons vendus en boîte fermée, pour adulte, avec la mention « ne se mange pas ».
+| 04/12 | macarons-mise-en-boite / boite-fermee | ? | CONTENANT proposé : boîte kraft carrée à fenêtre, papier de soie vert | ? macarons par boîte (8 ou 9 à l image) | — | Christelle : « cela pourrait aller dans ce type de contenant » |
