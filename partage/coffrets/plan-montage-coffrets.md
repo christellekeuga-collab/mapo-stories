@@ -136,7 +136,7 @@ Stock Miel Poids Plume total : 43 + 28 = 71.
 
 
 ## CORRECTION 04/12 (chiffres du registre de stock) — remplace « lot de 28 Miel »
-Miel·Avoine en plus : 31 savons → 23 au palier 99 g (100 g ×17, 102 g ×1, 103 g ×3, 104 g ×2) + 8 sous 99 g réels.
+Miel·Avoine en plus (lot MI1225) : 31 savons → 23 au palier 99 g (100 g ×17, 102 g ×1, 103 g ×3, 104 g ×2) + 8 sous 99 g réels.
 - 21 Miel 99 g → mini Douceur (avec Kokum 50 g). Mini Douceur 50 = 29 (Miel 108/112) + 21 (Miel 99).
   Poids minimum d'un mini Douceur : 99 + 50 = 149 g → fiche mini Douceur : « au moins 149 g ».
 - 2 Miel 99 g → vendus seuls 6,90 €.
