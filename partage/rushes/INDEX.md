@@ -23,3 +23,4 @@
 | 04/12 | emballage-kraft-1/2/3 | savon emballé à la main dans le kraft, gants noirs |
 | 04/12 | pesee-savon-bicolore / pesee-coupe-atelier | savon bicolore sur balance, atelier avec pains découpés |
 | 04/12 | (doublon) pinceau | déjà reçu |
+| 04/12 | 2026-12-04_savons-formes-enfants.mov | savons moulés : figurines (voiture, camion, tracteur, moto, lapin, dino, licorne, souris, œuf…), hexagones, dômes |
