@@ -45,8 +45,8 @@ for (cx,cy,w0,w1,n,label,font) in shots:
         else:
             ap=lambda st:max(0,min(1,(i-st)/7)); A=ap(4)
             if A>0: img=band(img,1380,400,A,[(1470+(1-A)*30,cfg['name'],f124,G,A),
-                (1590+(1-ap(14))*30,'9,90 € · lien en bio',f80,GOLD,ap(14)),
-                (1690+(1-ap(24))*30,'Dernière commande : 17/12',f54,G,ap(24))])
+                (1590+(1-ap(14))*30,cfg.get('price','9,90 € · lien en bio'),f80,GOLD,ap(14)),
+                (1690+(1-ap(24))*30,cfg.get('last','Dernière commande : 17/12'),f54,G,ap(24))])
         p.stdin.write(img.tobytes())
 p.stdin.close(); p.wait()
 D=7.7
