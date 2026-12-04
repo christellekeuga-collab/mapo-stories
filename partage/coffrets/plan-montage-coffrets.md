@@ -120,3 +120,16 @@ Bilan 50 g : Kokum 86/86 · Calendula 29/29 · Tamanu 17/17 · Charbon 46/46 · 
 Étiqueter et peser les 28 Miel du lot. Un Miel sous 105 g va en mini Douceur (le mini annonce « au moins 150 g »), jamais en vente seul sous l'étiquette.
 
 Chiffre d'affaires : grands 170 × 13,80 = 2 346,00 € · minis 123 × 9,90 = 1 217,70 € · seuls 13 × 6,90 = 89,70 € · **total 3 653,40 €**.
+
+## Savons lourds (hors coffrets) — décision 04/12
+Prix boutique constatés (lecture Shopify, rien modifié) : 120 g = 8,50 € · Duo 2 × 120 g = 14,90 €.
+
+| Gamme | Lourds | Duos (14,90 €) | Seuls (8,50 €) |
+|---|---|---|---|
+| Tamanu (120 g) | 40 | 20 | 0 |
+| Charbon (116–125 g) | 23 | 11 | 1 |
+| Curcuma (120 g) | 21 | 10 | 1 |
+| **Total** | 84 | **41** | **2** |
+
+CA : 41 × 14,90 = 610,90 € + 2 × 8,50 = 17,00 € → **627,90 €**. Aucune découpe.
+Stock Miel Poids Plume total : 43 + 28 = 71.
