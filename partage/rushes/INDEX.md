@@ -29,3 +29,4 @@
 | 04/12 | 2026-12-04_macarons-un-par-un-restauree.mp4 | 8 macarons posés un par un sur balance, 15,74 → 130,56 g |
 | 04/12 | 2026-12-04_macarons-mise-en-boite.mov | macarons rangés dans une boîte kraft carrée à fenêtre, papier vert dedans |
 | 04/12 | 2026-12-04_macarons-boite-fermee.mov | même boîte fermée, montrée sous tous les angles |
+| 04/12 | 2026-12-04_hexagones-miel-pesee.mov | hexagones Miel·Avoine·Chèvre (abeille / nid-d'abeilles) ajoutés un par un sur balance, 81,64 → 152,64 g |
