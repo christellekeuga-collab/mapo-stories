@@ -36,6 +36,12 @@ PARTS = [
                (6.10, 8.70, "nettoient, cuisinent,\\Nlivrent."),
                (9.45, 11.60, "Leur travail accompagne\\Nla fête des autres."),
                (12.45, 14.00, "Il la rend possible.")]),
+    dict(n=3, clip="clip3.mp4", segs=[(0.0, 7.6), (9.3, 11.2), (12.5, 14.4)],
+         out=f"observatoire-{NUM}-ceux-qui-ne-comptent-pas-3-sur-6.mp4", next=True,
+         subs=[(0.00, 2.20, "Ils sont présents dans la scène."),
+               (2.80, 7.40, "Mais absents de l'attention\\Nde ceux qui en profitent."),
+               (9.70, 11.00, "Visibles."),
+               (12.70, 14.40, "Rarement regardés.")]),
 ]
 
 CUT = 0.5     # coupure nette : noir et silence, sans texte
