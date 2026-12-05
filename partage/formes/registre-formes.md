@@ -29,22 +29,22 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | lot3-hibou-22g | ? | hibou | 1 | 21,78 g | |
 | 05/12 | lot3-hexagones-abeille | ? | hexagone abeille (fond miel) | ≥ 3 (vidéo coupée) | ≈ 10 g pièce | nombre total à donner |
 | 05/12 | lot3-hexagones-abeille-suite | ? (même lot que hexagones abeille fond miel) | hexagone abeille / nid-d'abeilles | ≈ 10 estimés (à confirmer) | 103,89 g au total | suite de la vidéo coupée (démarre à 38,46 g) |
-| 05/12 | noir-camion-73g / camion-79g / camion-65g | ? (pâte noire) | camion | 3 | 73,26 / 79,02 / 65,36 g | |
-| 05/12 | noir-bus-83g / bus-68g | ? (pâte noire) | bus | 2 | 82,58 / 67,50 g | |
-| 05/12 | noir-combi-107g | ? (pâte noire) | combi (van) | 1 | 106,76 g | |
-| 05/12 | noir-tracteur-66g / tracteur-64g | ? (pâte noire) | tracteur | 2 | 65,55 / 63,75 g | |
-| 05/12 | noir-moto-79g / moto-57g | ? (pâte noire) | moto | 2 | 79,02 / 57,22 g | |
-| 05/12 | noir-voiture-63g | ? (pâte noire) | voiture | 1 | 63,35 g | |
-| 05/12 | noir-ourson-57g | ? (pâte noire) | ourson | 1 | 56,58 g | |
-| 05/12 | noir-coquillage-23g | ? (pâte noire) | coquillage | 1 | 23,07 g | |
-| 05/12 | noir-coeurs-x2 | ? (pâte noire) | cœur (motif battement) | 2 | 20,63 / 21,28 g | |
-| 05/12 | noir-boules-noel-x2 | ? (pâte noire) | boule de Noël | 2 | 18,90 / 20,71 g (39,61 g) | |
-| 05/12 | noir-etoile-22g | ? (pâte noire) | étoile | 1 | 21,63 g | |
-| 05/12 | noir-animal-dino-x2 | ? (pâte noire) | petit animal + dinosaure | 2 | 26,61 / 32,49 g | |
-| 05/12 | noir-coeurs-groupe | ? (pâte noire) | cœurs (vague, chat, « BABY ») | 3 en plus des 2 cœurs déjà notés | 95,25 g les 5 ; les 3 nouveaux ≈ 52,7 g | démarre avec les 2 cœurs battement (42,51 g) |
-| 05/12 | noir-animaux-x2 | ? (pâte noire) | petits animaux | 2 | 21,77 / 31,39 g | |
-| 05/12 | noir-hibou-poisson | ? (pâte noire) | hibou + poisson | 2 | 17,20 / 21,33 g | |
-| 05/12 | noir-hexagones | ? (pâte noire) | hexagone abeille / nid-d'abeilles | ≈ 9 estimés (à confirmer) | 60,12 g ; ≈ 6,7 g pièce | reçue 2 fois (AFDDAC54) |
+| 05/12 | noir-camion-73g / camion-79g / camion-65g | Charbon | camion | 3 | 73,26 / 79,02 / 65,36 g | |
+| 05/12 | noir-bus-83g / bus-68g | Charbon | bus | 2 | 82,58 / 67,50 g | |
+| 05/12 | noir-combi-107g | Charbon | combi (van) | 1 | 106,76 g | |
+| 05/12 | noir-tracteur-66g / tracteur-64g | Charbon | tracteur | 2 | 65,55 / 63,75 g | |
+| 05/12 | noir-moto-79g / moto-57g | Charbon | moto | 2 | 79,02 / 57,22 g | |
+| 05/12 | noir-voiture-63g | Charbon | voiture | 1 | 63,35 g | |
+| 05/12 | noir-ourson-57g | Charbon | ourson | 1 | 56,58 g | |
+| 05/12 | noir-coquillage-23g | Charbon | coquillage | 1 | 23,07 g | |
+| 05/12 | noir-coeurs-x2 | Charbon | cœur (motif battement) | 2 | 20,63 / 21,28 g | |
+| 05/12 | noir-boules-noel-x2 | Charbon | boule de Noël | 2 | 18,90 / 20,71 g (39,61 g) | |
+| 05/12 | noir-etoile-22g | Charbon | étoile | 1 | 21,63 g | |
+| 05/12 | noir-animal-dino-x2 | Charbon | petit animal + dinosaure | 2 | 26,61 / 32,49 g | |
+| 05/12 | noir-coeurs-groupe | Charbon | cœurs (vague, chat, « BABY ») | 3 en plus des 2 cœurs déjà notés | 95,25 g les 5 ; les 3 nouveaux ≈ 52,7 g | démarre avec les 2 cœurs battement (42,51 g) |
+| 05/12 | noir-animaux-x2 | Charbon | petits animaux | 2 | 21,77 / 31,39 g | |
+| 05/12 | noir-hibou-poisson | Charbon | hibou + poisson | 2 | 17,20 / 21,33 g | |
+| 05/12 | noir-hexagones | Charbon | hexagone abeille / nid-d'abeilles | ≈ 9 estimés (à confirmer) | 60,12 g ; ≈ 6,7 g pièce | reçue 2 fois (AFDDAC54) |
 | 05/12 | rose-moto-79g | ? (pâte rose) | moto | 1 | 78,90 g | |
 | 05/12 | rose-voiture-77g | ? (pâte rose) | voiture | 1 | 76,95 g | |
 | 05/12 | rose-combi-103g | ? (pâte rose) | combi (van) | 1 | 102,71 g | |
