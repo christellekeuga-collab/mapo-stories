@@ -55,10 +55,10 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | blanc-combi-100g | ? (blanc) | combi (van) | 1 | 100,42 g | reçue 2 fois (0236C939) |
 | 05/12 | blanc-coeur-ours-hexagone | ? (blanc) | cœur à inscription + petit ours + hexagone | 3 | 29,14 / 25,88 / 9,02 g | |
 | 05/12 | blanc-etoile-25g | ? (blanc) | étoile | 1 | 24,54 g | |
-| 05/12 | rose-pale-coeur-poisson-dino | ? (rose pâle/crème) | cœur battement + poisson + dinosaure | 3 | 26,80 / 27,44 / 32,95 g | |
-| 05/12 | rose-pale-vue-ensemble | ? (rose pâle/crème) | vue d'ensemble sans balance : poissons, coquillages, cœurs, lapins, dinos, étoiles | à compter | — | |
+| 05/12 | rose-pale-coeur-poisson-dino | Karité · Lait de coco | cœur battement + poisson + dinosaure | 3 | 26,80 / 27,44 / 32,95 g | |
+| 05/12 | rose-pale-vue-ensemble | Karité · Lait de coco | vue d'ensemble sans balance : poissons, coquillages, cœurs, lapins, dinos, étoiles | à compter | — | |
 | 05/12 | blanc-camion-ours-boules-coeur (Drive) | ? (blanc) | camion + petit ours + 3 boules de Noël + cœur | 6 | 89,71 / 28,12 / 26,81 / 27,43 / 29,94 / 23,80 g | |
 | 05/12 | blanc-hexagones-x13 (Drive) | ? (blanc) | hexagone abeille / nid-d'abeilles | ≈ 13 estimés (à confirmer) | 117,19 g ; ≈ 9 g pièce | reçue 2 fois (F5E7C967) |
-| 05/12 | rose-pale-souris-ours-poissons (Drive) | ? (rose pâle) | souris ×2, petit ours ×2, poisson ×2 | 6 | ≈ 31,9 / 36,3 / 22,1 / 23,3 / 22,6 / 27,9 g | lecture balance floue, ± 0,5 g |
-| 05/12 | rose-pale-poisson-coquillage-coeurs (Drive) | ? (rose pâle) | poisson, coquillage, 2 cœurs, baleine, moufle | 6 | 24,71 / 24,31 / 26,94 / 25,34 / 19,43 / 20,35 g | reçue 2 fois (E1E0C497) |
-| 05/12 | rose-pale-souris-dino-coeur-poisson (Drive) | ? (rose pâle) | souris ×2, dinosaure, cœur à inscription, poisson, petit dino à pics | 6 | 32,48 / 31,45 / 29,55 / 27,67 / 25,95 / 32,85 g | |
+| 05/12 | rose-pale-souris-ours-poissons (Drive) | Karité · Lait de coco | souris ×2, petit ours ×2, poisson ×2 | 6 | ≈ 31,9 / 36,3 / 22,1 / 23,3 / 22,6 / 27,9 g | lecture balance floue, ± 0,5 g |
+| 05/12 | rose-pale-poisson-coquillage-coeurs (Drive) | Karité · Lait de coco | poisson, coquillage, 2 cœurs, baleine, moufle | 6 | 24,71 / 24,31 / 26,94 / 25,34 / 19,43 / 20,35 g | reçue 2 fois (E1E0C497) |
+| 05/12 | rose-pale-souris-dino-coeur-poisson (Drive) | Karité · Lait de coco | souris ×2, dinosaure, cœur à inscription, poisson, petit dino à pics | 6 | 32,48 / 31,45 / 29,55 / 27,67 / 25,95 / 32,85 g | |
