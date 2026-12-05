@@ -50,7 +50,7 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | rose-combi-103g | ? (pâte rose) | combi (van) | 1 | 102,71 g | |
 | 05/12 | rose-vue-ensemble-1/2, rose-animaux-1/2 | ? (pâte rose) | vue d'ensemble sans balance : voitures, camions, moto, combi, lapin, ours, coquillage, dauphin, hibou | à compter | — | reçue 2 fois (027C5A31) |
 | 05/12 | rose-bus-engin-ourson | ? (pâte rose) | bus + engin de chantier + petit ours | 3 | 80,42 / 69,83 / 26,97 g | reçue 2 fois (7CAC48CB) |
-| 05/12 | macarons-marbres-gris-x7 | ? (marbré gris/crème) | macaron | 7 | 106,05 g ; ≈ 15,1 g pièce | reçue 2 fois (07CDBE40) |
+| 05/12 | macarons-marbres-gris-x7 | Tamanu | macaron | 7 | 106,05 g ; ≈ 15,1 g pièce | reçue 2 fois (07CDBE40) |
 | 05/12 | macarons-creme-x2 | ? (crème) | macaron | 2 | 31,92 g (16,47 + 15,45) | |
 | 05/12 | blanc-combi-100g | Kokum | combi (van) | 1 | 100,42 g | reçue 2 fois (0236C939) |
 | 05/12 | blanc-coeur-ours-hexagone | Kokum | cœur à inscription + petit ours + hexagone | 3 | 29,14 / 25,88 / 9,02 g | |
