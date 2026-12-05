@@ -30,3 +30,4 @@
 | 04/12 | 2026-12-04_macarons-mise-en-boite.mov | macarons rangés dans une boîte kraft carrée à fenêtre, papier vert dedans |
 | 04/12 | 2026-12-04_macarons-boite-fermee.mov | même boîte fermée, montrée sous tous les angles |
 | 04/12 | 2026-12-04_hexagones-miel-pesee.mov | hexagones Miel·Avoine·Chèvre (abeille / nid-d'abeilles) ajoutés un par un sur balance, 81,64 → 152,64 g |
+| 05/12 | 2026-12-05_macarons-miel-8-restauree.mp4 | version restaurée de la pesée des 8 macarons (130,53 g), gamme Miel. Doublon reçu : 2716E9FB…mov = mise en boîte déjà indexée |
