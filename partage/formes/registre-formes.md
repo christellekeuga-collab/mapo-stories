@@ -45,11 +45,11 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | noir-animaux-x2 | Charbon | petits animaux | 2 | 21,77 / 31,39 g | |
 | 05/12 | noir-hibou-poisson | Charbon | hibou + poisson | 2 | 17,20 / 21,33 g | |
 | 05/12 | noir-hexagones | Charbon | hexagone abeille / nid-d'abeilles | ≈ 9 estimés (à confirmer) | 60,12 g ; ≈ 6,7 g pièce | reçue 2 fois (AFDDAC54) |
-| 05/12 | rose-moto-79g | ? (pâte rose) | moto | 1 | 78,90 g | |
-| 05/12 | rose-voiture-77g | ? (pâte rose) | voiture | 1 | 76,95 g | |
-| 05/12 | rose-combi-103g | ? (pâte rose) | combi (van) | 1 | 102,71 g | |
-| 05/12 | rose-vue-ensemble-1/2, rose-animaux-1/2 | ? (pâte rose) | vue d'ensemble sans balance : voitures, camions, moto, combi, lapin, ours, coquillage, dauphin, hibou | à compter | — | reçue 2 fois (027C5A31) |
-| 05/12 | rose-bus-engin-ourson | ? (pâte rose) | bus + engin de chantier + petit ours | 3 | 80,42 / 69,83 / 26,97 g | reçue 2 fois (7CAC48CB) |
+| 05/12 | rose-moto-79g | Karité · Lait de coco (rose) | moto | 1 | 78,90 g | |
+| 05/12 | rose-voiture-77g | Karité · Lait de coco (rose) | voiture | 1 | 76,95 g | |
+| 05/12 | rose-combi-103g | Karité · Lait de coco (rose) | combi (van) | 1 | 102,71 g | |
+| 05/12 | rose-vue-ensemble-1/2, rose-animaux-1/2 | Karité · Lait de coco (rose) | vue d'ensemble sans balance : voitures, camions, moto, combi, lapin, ours, coquillage, dauphin, hibou | à compter | — | reçue 2 fois (027C5A31) |
+| 05/12 | rose-bus-engin-ourson | Karité · Lait de coco (rose) | bus + engin de chantier + petit ours | 3 | 80,42 / 69,83 / 26,97 g | reçue 2 fois (7CAC48CB) |
 | 05/12 | macarons-marbres-gris-x7 | Tamanu | macaron | 7 | 106,05 g ; ≈ 15,1 g pièce | reçue 2 fois (07CDBE40) |
 | 05/12 | macarons-creme-x2 | ? (crème) | macaron | 2 | 31,92 g (16,47 + 15,45) | |
 | 05/12 | blanc-combi-100g | Kokum | combi (van) | 1 | 100,42 g | reçue 2 fois (0236C939) |
