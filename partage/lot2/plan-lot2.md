@@ -21,7 +21,7 @@ Départ = stock du plan, moins les ventes. Mise à jour chaque matin à partir d
 
 | Jour | Coffret du jour | Scène (S1) | Offre (S3) | Reel 18h | Matière |
 |---|---|---|---|---|---|
-| Mer 10/12 | **Cocon** (75) | « La peau qui tire encore après la crème. » | Cocon · 13,80 € · 3e savon offert + 50 g offert · il en reste X | Atelier : plateau de savons blancs, pinceau | ⛔ photo Cocon monté |
+| Mer 10/12 | **Cocon** (75) | « La peau qui tire encore après la crème. » | Cocon · 13,80 € · 3e savon offert · il en reste X | Atelier : plateau de savons blancs, pinceau | ⛔ photo Cocon monté |
 | Jeu 11/12 | **Mini Douceur** (50) | « Pour celle qui réagit à tout. » | Story vivante Douceur + compteur | Caisses de mini savons + soudeuse | ✅ prêt |
 | Ven 12/12 | **Peau nette** grand (46) + mini (44) | « Ton frère. Ton ado. Celui qui brille avant midi. » | Grand 13,80 € / mini 9,90 € · compteurs | Pesée Tamanu + Charbon | ⛔ photo Peau nette grand · ✅ mini prêt |
 | Sam 13/12 | **Cocon** (2e passage) | Marché du Nayou si la date tombe ce jour-là | Cocon · compteur | « Retrouvez-moi au Nayou » | ⛔ date du marché, façade du Nayou |

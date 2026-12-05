@@ -143,3 +143,7 @@ Miel·Avoine en plus (lot MI1225) : 31 savons → 23 au palier 99 g (100 g ×17,
 - 8 Miel sous 99 g → vendus seuls au marché du Nayou, poids réel écrit, 5,90 €.
 Vendus seuls au total : Miel 99 g ×2 · Lavande ×6 · Miel petit poids ×8 · Charbon lourd ×1 · Curcuma lourd ×1.
 CA total si tout part : 4 294,00 €.
+
+## CORRECTION 05/12 (Christelle) : pas de 50 g offert dans les grands coffrets
+Le tableau « Savon 50 g offert dans chaque grand coffret » est ANNULÉ. Les 50 g servent uniquement aux minis (Kokum 50, Charbon 44, Calendula 29).
+Les autres 50 g sont hors coffrets, destination à décider : Kokum 36, Curcuma 93, Charbon 2, Tamanu 17, Lavande 10, Karité 8, Miel 4.
