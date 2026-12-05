@@ -1,5 +1,7 @@
 # Savons moulés — bilan et décision (05/12, après « c'est tout » et validation des planches)
 
+> **05/12 — point 1 (vente des figurines à l'unité) ANNULÉ par Christelle : figurines vendues uniquement en compositions. Nouvelle stratégie en cours (inventaire complet + boîtes + bouchons à recevoir en photo).**
+
 ## Bilan validé
 | Famille | Pièces | Poids | Détail |
 |---|---|---|---|
