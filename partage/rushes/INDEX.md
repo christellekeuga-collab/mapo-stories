@@ -31,3 +31,10 @@
 | 04/12 | 2026-12-04_macarons-boite-fermee.mov | même boîte fermée, montrée sous tous les angles |
 | 04/12 | 2026-12-04_hexagones-miel-pesee.mov | hexagones Miel·Avoine·Chèvre (abeille / nid-d'abeilles) ajoutés un par un sur balance, 81,64 → 152,64 g |
 | 05/12 | 2026-12-05_macarons-miel-8-restauree.mp4 | version restaurée de la pesée des 8 macarons (130,53 g), gamme Miel. Doublon reçu : 2716E9FB…mov = mise en boîte déjà indexée |
+| 05/12 | 2026-12-05_hexagones-miel-pesee-debut.mov | début de la pesée des hexagones Miel : 0 → 73,05 g (8 pièces). Même partie reçue 2 fois (0C4E585E et C9612186) |
+| 05/12 | 2026-12-05_figurines-souris-pesee.mov | figurines souris posées une par une : 3 pièces, 111,17 g |
+| 05/12 | 2026-12-05_figurines-dinosaures-pesee.mov | figurines dinosaures pesées une par une : 38,25 / 33,99 / 38,69 g |
+| 05/12 | 2026-12-05_figurines-coeurs-pesee.mov | figurines cœurs avec inscription : 29,98 g et 30,95 g |
+| 05/12 | 2026-12-05_figurine-tracteur-pesee.mov | figurine tracteur : 72,05 g |
+| 05/12 | 2026-12-05_figurine-combi-pesee.mov | figurine combi (van) : 105,26 g |
+| 05/12 | doublons reçus, non ajoutés | 6DEF8788.mov = brut des 8 macarons Miel (0 → 130,56 g) ; video_restaure_2.mp4 = déjà reçu le 04/12 |

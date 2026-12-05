@@ -13,3 +13,9 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 04/12 | macarons-mise-en-boite / boite-fermee | Miel | CONTENANT proposé : boîte kraft carrée à fenêtre, papier de soie vert | ? macarons par boîte (8 ou 9 à l image) | — | Christelle : « cela pourrait aller dans ce type de contenant » |
 | 04/12 | hexagones-miel-pesee.mov | Miel·Avoine·Chèvre | hexagone, motif abeille ou nid-d'abeilles | 17 (confirmé) | 152,64 g au total ; ≈ 8,98 g pièce | la vidéo démarre à 81,64 g (≈ 9 pièces déjà posées) |
 | 05/12 | macarons-miel-8-restauree.mp4 | Miel | macaron | 8 (mêmes que le 04/12, pas en plus) | 130,53 g | gamme confirmée par Christelle |
+| 05/12 | hexagones-miel-pesee-debut.mov | Miel·Avoine·Chèvre | hexagone | 8 (déjà dans les 17) | 73,05 g | début de la même pesée, pas en plus |
+| 05/12 | figurines-souris-pesee.mov | ? | souris | 3 | 111,17 g (≈ 37 g pièce) | |
+| 05/12 | figurines-dinosaures-pesee.mov | ? | dinosaure | 3 (à confirmer) | 38,25 / 33,99 / 38,69 g | pesés un par un |
+| 05/12 | figurines-coeurs-pesee.mov | ? | cœur avec inscription | 2 | 29,98 / 30,95 g | |
+| 05/12 | figurine-tracteur-pesee.mov | ? | tracteur | 1 | 72,05 g | |
+| 05/12 | figurine-combi-pesee.mov | ? | combi (van) | 1 | 105,26 g | |
