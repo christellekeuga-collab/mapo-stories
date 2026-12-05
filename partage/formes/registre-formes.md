@@ -20,7 +20,7 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | figurine-tracteur-pesee.mov | Douceur | tracteur | 1 | 72,05 g | |
 | 05/12 | figurine-combi-pesee.mov | Douceur | combi (van) | 1 | 105,26 g | |
 | 05/12 | lot3-camion-80g / camion-76g | Calendula | camion | 2 | 80,47 / 75,82 g | |
-| 05/12 | lot3-tracteur-72g / tracteur-77g | Calendula | tracteur | 2 | 72,08 / 76,62 g | 72,08 g proche du tracteur Douceur (72,05 g) : même pièce ou autre ? |
+| 05/12 | lot3-tracteur-72g / tracteur-77g | Calendula | tracteur | 2 | 72,08 / 76,62 g | 2 tracteurs distincts (confirmé) |
 | 05/12 | lot3-moto-72g | Calendula | moto | 1 | 71,93 g | |
 | 05/12 | lot3-voiture-72g | Calendula | voiture | 1 | 71,68 g | |
 | 05/12 | lot3-lapin-56g / lapin-54g | Calendula | lapin | 2 | 55,85 / 53,72 g | |
@@ -28,7 +28,7 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | lot3-souris-x2 | Calendula | souris | 2 | 70,13 g (37,23 + 32,90) | |
 | 05/12 | lot3-hibou-22g | Calendula | hibou | 1 | 21,78 g | |
 | 05/12 | lot3-hexagones-abeille | Miel·Avoine·Chèvre | hexagone abeille (fond miel) | ≥ 3 (vidéo coupée) | ≈ 10 g pièce | nombre total à donner |
-| 05/12 | lot3-hexagones-abeille-suite | Miel·Avoine·Chèvre | hexagone abeille / nid-d'abeilles | ≈ 10 estimés (à confirmer) | 103,89 g au total | suite de la vidéo coupée (démarre à 38,46 g) |
+| 05/12 | lot3-hexagones-abeille-suite | Miel·Avoine·Chèvre | hexagone abeille / nid-d'abeilles | 10 (confirmé) | 103,89 g au total | suite de la vidéo coupée (démarre à 38,46 g) |
 | 05/12 | noir-camion-73g / camion-79g / camion-65g | Charbon | camion | 3 | 73,26 / 79,02 / 65,36 g | |
 | 05/12 | noir-bus-83g / bus-68g | Charbon | bus | 2 | 82,58 / 67,50 g | |
 | 05/12 | noir-combi-107g | Charbon | combi (van) | 1 | 106,76 g | |
