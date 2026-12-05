@@ -29,6 +29,13 @@ PARTS = [
                (7.70, 10.50, "En décembre, les humains\\Npréparent leurs fêtes."),
                (11.40, 12.70, "Les lumières s'allument."),
                (13.25, 14.90, "Les repas se construisent.")]),
+    dict(n=2, clip="clip2.mp4", segs=[(0.0, 14.0)],
+         out=f"observatoire-{NUM}-ceux-qui-ne-comptent-pas-2-sur-6.mp4", next=True,
+         subs=[(0.00, 2.30, "Pourtant, rien ne se produit seul."),
+               (3.15, 5.70, "Des individus transportent,\\Nrangent,"),
+               (6.10, 8.70, "nettoient, cuisinent,\\Nlivrent."),
+               (9.45, 11.60, "Leur travail accompagne\\Nla fête des autres."),
+               (12.45, 14.00, "Il la rend possible.")]),
 ]
 
 CUT = 0.5     # coupure nette : noir et silence, sans texte
