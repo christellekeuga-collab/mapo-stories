@@ -42,6 +42,13 @@ PARTS = [
                (2.80, 7.40, "Mais absents de l'attention\\Nde ceux qui en profitent."),
                (9.70, 11.00, "Visibles."),
                (12.70, 14.40, "Rarement regardés.")]),
+    dict(n=4, clip="clip4.mp4", segs=[(0.0, 2.5), (2.95, 5.6), (6.75, 10.15), (11.1, 14.0)],
+         out=f"observatoire-{NUM}-ceux-qui-ne-comptent-pas-4-sur-6.mp4", next=True,
+         blur=[(0, 2.5, 490, 850, 200, 160), (8.5, 11.5, 790, 10, 280, 360)],
+         subs=[(0.00, 2.40, "Puis d'autres observations\\Nm'ont contredit."),
+               (3.05, 5.50, "Un enfant reconnaît un visage."),
+               (6.85, 10.10, "Une boisson chaude,\\Nofferte sans raison."),
+               (11.20, 14.00, "Un geste minuscule\\Nchange tout l'échange.")]),
 ]
 
 CUT = 0.5     # coupure nette : noir et silence, sans texte
@@ -103,6 +110,8 @@ def build(p):
     if p["next"]:
         glitches.append((dur - GLITCH, dur + 1))
     vf = f"scale=-2:{H}:flags=lanczos,crop={W}:{H},fps={FPS},setsar=1"
+    for b0, b1, x, y, w, h in p.get("blur", []):  # masque logos ou enseignes reconnaissables
+        vf += f",delogo=x={x}:y={y}:w={w}:h={h}:enable='between(t,{b0},{b1})'"
     for g0, g1 in glitches:
         g = f"enable='between(t,{g0:.2f},{g1:.2f})'"
         vf += f",noise=alls=80:allf=t+u:{g},rgbashift=rh=18:bh=-18:gv=6:{g},eq=contrast=1.4:{g}"
