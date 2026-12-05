@@ -28,7 +28,7 @@
 - [ ] Kokum 86 → Cocon 26 · Mini Douceur 50 · Douceur grand 10
 - [ ] Curcuma 93 → Cocon 32 · Peau nette grand 27 · Surprise 34
 - [ ] Charbon 46 → Mini Peau nette 44 · Peau nette grand 2
-- [ ] Calendula 29 → Mini Éclat
+- [x] Calendula 29 → Mini Éclat (fait le 05/12, tout le lot Calendula étiqueté)
 - [ ] Tamanu 17 → Peau nette grand
 - [ ] Lavande 10 → Cocon 9 · Surprise 1
 - [ ] Karité 8 → Cocon
