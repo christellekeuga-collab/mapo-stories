@@ -49,6 +49,12 @@ PARTS = [
                (3.05, 5.50, "Un enfant reconnaît un visage."),
                (6.85, 10.10, "Une boisson chaude,\\Nofferte sans raison."),
                (11.20, 14.00, "Un geste minuscule\\Nchange tout l'échange.")]),
+    dict(n=5, clip="clip5.mp4", segs=[(0.0, 6.1), (7.25, 14.1)],
+         out=f"observatoire-{NUM}-ceux-qui-ne-comptent-pas-5-sur-6.mp4", next=True,
+         subs=[(0.00, 2.90, "Je ne peux pas conclure\\Nà l'indifférence."),
+               (3.75, 6.05, "Mais leur attention\\Nsemble sélective."),
+               (7.35, 9.25, "Ils voient ce qu'ils reçoivent."),
+               (9.85, 14.10, "Moins ce qu'il a fallu\\Npour le recevoir.")]),
 ]
 
 CUT = 0.5     # coupure nette : noir et silence, sans texte
