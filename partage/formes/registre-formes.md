@@ -50,3 +50,10 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | rose-combi-103g | ? (pâte rose) | combi (van) | 1 | 102,71 g | |
 | 05/12 | rose-vue-ensemble-1/2, rose-animaux-1/2 | ? (pâte rose) | vue d'ensemble sans balance : voitures, camions, moto, combi, lapin, ours, coquillage, dauphin, hibou | à compter | — | reçue 2 fois (027C5A31) |
 | 05/12 | rose-bus-engin-ourson | ? (pâte rose) | bus + engin de chantier + petit ours | 3 | 80,42 / 69,83 / 26,97 g | reçue 2 fois (7CAC48CB) |
+| 05/12 | macarons-marbres-gris-x7 | ? (marbré gris/crème) | macaron | 7 | 106,05 g ; ≈ 15,1 g pièce | reçue 2 fois (07CDBE40) |
+| 05/12 | macarons-creme-x2 | ? (crème) | macaron | 2 | 31,92 g (16,47 + 15,45) | |
+| 05/12 | blanc-combi-100g | ? (blanc) | combi (van) | 1 | 100,42 g | reçue 2 fois (0236C939) |
+| 05/12 | blanc-coeur-ours-hexagone | ? (blanc) | cœur à inscription + petit ours + hexagone | 3 | 29,14 / 25,88 / 9,02 g | |
+| 05/12 | blanc-etoile-25g | ? (blanc) | étoile | 1 | 24,54 g | |
+| 05/12 | rose-pale-coeur-poisson-dino | ? (rose pâle/crème) | cœur battement + poisson + dinosaure | 3 | 26,80 / 27,44 / 32,95 g | |
+| 05/12 | rose-pale-vue-ensemble | ? (rose pâle/crème) | vue d'ensemble sans balance : poissons, coquillages, cœurs, lapins, dinos, étoiles | à compter | — | |
