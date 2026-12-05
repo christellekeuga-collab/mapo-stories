@@ -61,3 +61,4 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | blanc-hexagones-x13 (Drive) | ? (blanc) | hexagone abeille / nid-d'abeilles | ≈ 13 estimés (à confirmer) | 117,19 g ; ≈ 9 g pièce | reçue 2 fois (F5E7C967) |
 | 05/12 | rose-pale-souris-ours-poissons (Drive) | ? (rose pâle) | souris ×2, petit ours ×2, poisson ×2 | 6 | ≈ 31,9 / 36,3 / 22,1 / 23,3 / 22,6 / 27,9 g | lecture balance floue, ± 0,5 g |
 | 05/12 | rose-pale-poisson-coquillage-coeurs (Drive) | ? (rose pâle) | poisson, coquillage, 2 cœurs, baleine, moufle | 6 | 24,71 / 24,31 / 26,94 / 25,34 / 19,43 / 20,35 g | reçue 2 fois (E1E0C497) |
+| 05/12 | rose-pale-souris-dino-coeur-poisson (Drive) | ? (rose pâle) | souris ×2, dinosaure, cœur à inscription, poisson, petit dino à pics | 6 | 32,48 / 31,45 / 29,55 / 27,67 / 25,95 / 32,85 g | |

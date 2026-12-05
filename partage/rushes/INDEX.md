@@ -45,3 +45,4 @@
 | 05/12 | rose-bus-engin-ourson.mp4 (formes/videos) | pâte rose : bus 80,42 / engin 69,83 / ours 26,97 g. Doublon 33454ACD = 7CAC48CB |
 | 05/12 | 7 vidéos (macarons marbrés et crème, pièces blanches, rose pâle), copies légères dans partage/formes/videos/ | doublons : CB3C0217 = 07CDBE40 ; E40ABCA2 = 0236C939 |
 | 05/12 | Drive : 6 vidéos téléchargées (4 uniques), copies légères dans partage/formes/videos/. 1C207400 toujours privée, non reçue |
+| 05/12 | Drive 1C207400 reçue : pâte rose pâle, 6 pièces |
