@@ -28,3 +28,13 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | lot3-souris-x2 | ? | souris | 2 | 70,13 g (37,23 + 32,90) | |
 | 05/12 | lot3-hibou-22g | ? | hibou | 1 | 21,78 g | |
 | 05/12 | lot3-hexagones-abeille | ? | hexagone abeille (fond miel) | ≥ 3 (vidéo coupée) | ≈ 10 g pièce | nombre total à donner |
+| 05/12 | lot3-hexagones-abeille-suite | ? (même lot que hexagones abeille fond miel) | hexagone abeille / nid-d'abeilles | ≈ 10 estimés (à confirmer) | 103,89 g au total | suite de la vidéo coupée (démarre à 38,46 g) |
+| 05/12 | noir-camion-73g / camion-79g / camion-65g | ? (pâte noire) | camion | 3 | 73,26 / 79,02 / 65,36 g | |
+| 05/12 | noir-bus-83g / bus-68g | ? (pâte noire) | bus | 2 | 82,58 / 67,50 g | |
+| 05/12 | noir-combi-107g | ? (pâte noire) | combi (van) | 1 | 106,76 g | |
+| 05/12 | noir-tracteur-66g / tracteur-64g | ? (pâte noire) | tracteur | 2 | 65,55 / 63,75 g | |
+| 05/12 | noir-moto-79g / moto-57g | ? (pâte noire) | moto | 2 | 79,02 / 57,22 g | |
+| 05/12 | noir-voiture-63g | ? (pâte noire) | voiture | 1 | 63,35 g | |
+| 05/12 | noir-ourson-57g | ? (pâte noire) | ourson | 1 | 56,58 g | |
+| 05/12 | noir-coquillage-23g | ? (pâte noire) | coquillage | 1 | 23,07 g | |
+| 05/12 | noir-coeurs-x2 | ? (pâte noire) | cœur (motif battement) | 2 | 20,63 / 21,28 g | |
