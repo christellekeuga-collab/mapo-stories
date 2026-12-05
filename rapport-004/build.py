@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""Montage — Rapport d'observation n° 004 : Le temps qui manque.
+"""Montage — « Le temps qui manque », publié comme Rapport d'observation n° 003
+(fabriqué sous le n° 004 ; le 003 « Valeurs à géométrie variable » n'est pas publié).
 
 Mini-série en 3 épisodes courts, publiés le même jour.
+Format (décision du 5 déc., d'après les statistiques TikTok du 001) :
+épisode ≤ 18 s, accroche à l'image dès la première image, voix dès le début.
 Chaque épisode : un clip Canva (H3 Max) recadré en 1080x1920, sous-titres,
-bandeau « RAPPORT 004 · PARTIE X/3 », puis :
+bandeau « RAPPORT 003 · X/3 », puis :
   - parties 1 et 2 : coupure nette au milieu de la phrase (brouillage, noir, silence), sans texte ;
   - partie 3 : noir et carton final.
 """
 import os, subprocess
 
+NUM = "003"  # numéro public
 HERE = os.path.dirname(os.path.abspath(__file__))
 CLIPS = os.path.join(HERE, "clips")
 WORK = os.path.join(HERE, "work")
@@ -17,16 +21,15 @@ W, H, FPS = 1080, 1920, 30
 
 # segs : portions du clip conservées (secondes, temps du clip). Sous-titres en temps du clip.
 PARTS = [
-    dict(n=1, clip="clip1.mp4", segs=[(1.2, 13.4)],
-         out="rapport-004-partie-1-sur-3.mp4", next=True,
-         subs=[(1.64, 2.75, "Anomalie détectée."),
-               (3.12, 6.00, "En décembre, les humains répètent\\Ntous la même phrase."),
+    dict(n=1, clip="clip1.mp4", segs=[(1.5, 13.4)], hook="ANOMALIE DÉTECTÉE",
+         out=f"observatoire-{NUM}-le-temps-qui-manque-1-sur-3.mp4", next=True,
+         subs=[               (3.12, 6.00, "En décembre, les humains répètent\\Ntous la même phrase."),
                (6.40, 7.70, "« Je n'ai pas le temps. »"),
                (8.72, 11.00, "Alors j'ai mesuré\\Noù passait leur temps."),
                (11.55, 13.40, "Le résultat…")]),
     # partie 2 : reprend « Le résultat… » ; on retire 0,7 s de silence avant la dernière phrase
     dict(n=2, clip="clip2.mp4", segs=[(0.0, 10.8), (11.5, 14.3)],
-         out="rapport-004-partie-2-sur-3.mp4", next=True,
+         out=f"observatoire-{NUM}-le-temps-qui-manque-2-sur-3.mp4", next=True,
          subs=[(0.00, 0.85, "Résultat :"),
                (0.92, 2.25, "ils courent entre les magasins."),
                (2.40, 3.70, "Ils annulent un café."),
@@ -37,7 +40,7 @@ PARTS = [
                (11.60, 14.30, "Ce qui leur manque vraiment,\\Nc'est…")]),
     # partie 3 : finit la phrase coupée à la fin de la partie 2
     dict(n=3, clip="clip3.mp4", segs=[(0.0, 15.08)],
-         out="rapport-004-partie-3-sur-3.mp4", next=None,
+         out=f"observatoire-{NUM}-le-temps-qui-manque-3-sur-3.mp4", next=None,
          subs=[(0.00, 0.90, "… le courage."),
                (1.18, 4.00, "Le courage de donner leur temps\\Nà ce qui compte."),
                (4.38, 5.90, "Vous, en ce moment…"),
@@ -45,10 +48,10 @@ PARTS = [
                (8.76, 12.90, "Combien de secondes faudrait-il\\Npour appeler quelqu'un qui vous attend ?")]),
 ]
 
-CUT = 0.7     # coupure nette : noir et silence, sans texte
+CUT = 0.5     # coupure nette : noir et silence, sans texte
 GLITCH = 0.4  # brouillage avant la coupure
-BLACK = 1.0   # noir avant le carton final
-CARD = 2.5    # carton final
+BLACK = 0.4   # noir avant le carton final
+CARD = 1.8    # carton final
 
 
 def run(cmd):
@@ -71,6 +74,7 @@ STYLES = [
     "Style: Sub,Inter SemiBold,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,3.2,1.5,2,90,90,520,1",
     "Style: Hud,JetBrains Mono Medium,36,&H00F2D9B8,&H00F2D9B8,&H00000000,&H00000000,0,0,0,0,100,100,8,0,1,1.6,0,8,60,60,190,1",
     "Style: Big,JetBrains Mono Medium,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,6,0,1,0,0,5,60,60,0,1",
+    "Style: Hook,JetBrains Mono Medium,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H50000000,0,0,0,0,100,100,6,0,3,18,0,5,60,60,0,1",
     "Style: Small,JetBrains Mono Light,38,&H00D9C9B0,&H00D9C9B0,&H00000000,&H00000000,0,0,0,0,100,100,8,0,1,0,0,5,60,60,0,1",
     "", "[Events]",
     "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
@@ -134,7 +138,9 @@ def build(p):
 
     # 3) incrustations
     ev = list(STYLES)
-    ev.append(f"Dialogue: 1,{ts(0)},{ts(dur)},Hud,,0,0,0,,{{\\fad(150,150)}}{RED}●{BLUE}  RAPPORT 004 · {n}/3")
+    ev.append(f"Dialogue: 1,{ts(0)},{ts(dur)},Hud,,0,0,0,,{{\\fad(150,150)}}{RED}●{BLUE}  RAPPORT {NUM} · {n}/3")
+    if p.get("hook"):  # accroche visible dès la première image
+        ev.append(f"Dialogue: 2,{ts(0)},{ts(1.6)},Hook,,0,0,0,,{{\\fad(0,200)\\pos({W // 2},{int(H * 0.30)})}}{RED}●{{\\c&HFFFFFF&}} {p['hook']}")
     for s, e, txt in p["subs"]:
         a, b = to_out(s), min(to_out(e), dur)
         if b > a:
@@ -143,8 +149,8 @@ def build(p):
     if not p["next"]:
         c = t0 + BLACK
         ev.append(f"Dialogue: 0,{ts(c)},{ts(c + CARD)},Big,,0,0,0,,{{\\fad(120,0)\\pos({W // 2},{H // 2 - 70})}}"
-                  "RAPPORT D'OBSERVATION N° 004")
-        ev.append(f"Dialogue: 0,{ts(c + 0.35)},{ts(c + CARD)},Small,,0,0,0,,{{\\fad(120,0)\\pos({W // 2},{H // 2 + 10})}}"
+                  f"RAPPORT D'OBSERVATION N° {NUM}")
+        ev.append(f"Dialogue: 0,{ts(c + 0.25)},{ts(c + CARD)},Small,,0,0,0,,{{\\fad(120,0)\\pos({W // 2},{H // 2 + 10})}}"
                   "FIN DE TRANSMISSION.")
     ass = os.path.join(WORK, f"p{n}.ass")
     open(ass, "w", encoding="utf-8").write("\n".join(ev) + "\n")
