@@ -39,10 +39,10 @@ PARTS = [
     dict(n=3, clip="clip3.mp4", segs=[(0.0, 15.08)],
          out="rapport-004-partie-3-sur-3.mp4", next=None,
          subs=[(0.00, 0.90, "… le courage."),
-               (1.20, 4.20, "Le courage de donner leur temps\\Nà ce qui compte."),
-               (4.58, 6.10, "Vous, en ce moment…"),
-               (6.42, 7.60, "vous faites défiler."),
-               (8.42, 12.40, "Combien de secondes faudrait-il\\Npour appeler quelqu'un qui vous attend ?")]),
+               (1.18, 4.00, "Le courage de donner leur temps\\Nà ce qui compte."),
+               (4.38, 5.90, "Vous, en ce moment…"),
+               (6.20, 7.90, "vous êtes en train\\Nde faire défiler."),
+               (8.76, 12.90, "Combien de secondes faudrait-il\\Npour appeler quelqu'un qui vous attend ?")]),
 ]
 
 CUT = 0.7     # coupure nette : noir et silence, sans texte
