@@ -39,6 +39,8 @@ for i, p in enumerate(PARTS):
     if i < len(PARTS) - 1:
         gl.append((dur - GL, dur + 1))
     vf = f"scale=-2:{H}:flags=lanczos,crop={W}:{H},fps={FPS},setsar=1"
+    for b0, b1, x, y, w, h in p.get("blur", []):
+        vf += f",delogo=x={x}:y={y}:w={w}:h={h}:enable='between(t,{b0},{b1})'"
     for g0, g1 in gl:
         g = f"enable='between(t,{g0:.2f},{g1:.2f})'"
         vf += f",noise=alls=80:allf=t+u:{g},rgbashift=rh=18:bh=-18:gv=6:{g},eq=contrast=1.4:{g}"

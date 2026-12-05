@@ -14,3 +14,8 @@ Hashtags communs : #lobservatoirehumain #noel #scifi #microserie #pourtoi
 - **21h00 · 4/4** : « Quelle phrase gardez-vous pour « un autre jour » ? Personne n'est obligé de répondre. Mais vous y pensez. Rapport 004 · 4/4 »
 
 Conseils : épingler en commentaire le lien de l'épisode précédent ; ranger les épisodes dans une playlist TikTok « Rapport 004 ».
+
+## Rapport 005 — Ceux qui ne comptent pas (dim. 7 déc., 19h30, film complet)
+« Derrière chaque fête, il y a des gens qu'on croise sans les voir. L'Observateur les a regardés. 👁️ Rapport 005
+Qui a rendu votre dernière fête possible ? Connaissez-vous son prénom ? »
+#lobservatoirehumain #noel #scifi #pourtoi

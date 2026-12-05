@@ -32,6 +32,13 @@
 - **Fin** : « Quelle phrase gardez-vous pour un autre jour ? »
 - **Procédés** : répliques citées par l'Observateur ; accroche « PAROLE INTERROMPUE » ; formule « J'ai d'abord cru… Mais… ».
 
+### Rapport 005 — Ceux qui ne comptent pas (publication le 7 déc. 2026, film de 78 s)
+- **Sujet** : ceux qui rendent les fêtes possibles (livreur, caissière, agent d'entretien, cuisinier).
+- **Scènes clés** : colis pris sans un regard, enfant qui salue le livreur, boisson chaude offerte, famille derrière une vitre et agent qui balaie.
+- **Révision** : pas d'indifférence générale, mais une attention sélective.
+- **Fin** : « Qui a rendu votre dernière fête possible ? Connaissez-vous son prénom ? »
+- **Procédés** : ouverture sur un geste puis l'observatoire ; écrans translucides montrant les deux mondes ; extinction des écrans jusqu'au noir.
+
 ## Procédés déjà usés
 
 - **Fin en « Si personne ne… »** : utilisée dans 001 ET 002. **Interdite désormais.**
