@@ -38,3 +38,14 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | noir-ourson-57g | ? (pâte noire) | ourson | 1 | 56,58 g | |
 | 05/12 | noir-coquillage-23g | ? (pâte noire) | coquillage | 1 | 23,07 g | |
 | 05/12 | noir-coeurs-x2 | ? (pâte noire) | cœur (motif battement) | 2 | 20,63 / 21,28 g | |
+| 05/12 | noir-boules-noel-x2 | ? (pâte noire) | boule de Noël | 2 | 18,90 / 20,71 g (39,61 g) | |
+| 05/12 | noir-etoile-22g | ? (pâte noire) | étoile | 1 | 21,63 g | |
+| 05/12 | noir-animal-dino-x2 | ? (pâte noire) | petit animal + dinosaure | 2 | 26,61 / 32,49 g | |
+| 05/12 | noir-coeurs-groupe | ? (pâte noire) | cœurs (vague, chat, « BABY ») | 3 en plus des 2 cœurs déjà notés | 95,25 g les 5 ; les 3 nouveaux ≈ 52,7 g | démarre avec les 2 cœurs battement (42,51 g) |
+| 05/12 | noir-animaux-x2 | ? (pâte noire) | petits animaux | 2 | 21,77 / 31,39 g | |
+| 05/12 | noir-hibou-poisson | ? (pâte noire) | hibou + poisson | 2 | 17,20 / 21,33 g | |
+| 05/12 | noir-hexagones | ? (pâte noire) | hexagone abeille / nid-d'abeilles | ≈ 9 estimés (à confirmer) | 60,12 g ; ≈ 6,7 g pièce | reçue 2 fois (AFDDAC54) |
+| 05/12 | rose-moto-79g | ? (pâte rose) | moto | 1 | 78,90 g | |
+| 05/12 | rose-voiture-77g | ? (pâte rose) | voiture | 1 | 76,95 g | |
+| 05/12 | rose-combi-103g | ? (pâte rose) | combi (van) | 1 | 102,71 g | |
+| 05/12 | rose-vue-ensemble-1/2, rose-animaux-1/2 | ? (pâte rose) | vue d'ensemble sans balance : voitures, camions, moto, combi, lapin, ours, coquillage, dauphin, hibou | à compter | — | reçue 2 fois (027C5A31) |

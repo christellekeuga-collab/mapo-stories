@@ -41,3 +41,4 @@
 | 05/12 | lot3 (15 vidéos, `2026-12-05_lot3-*.mov`) | figurines pesées une par une, gamme non dite : camion 80,47 / camion 75,82 / tracteur 72,08 / tracteur 76,62 / moto 71,93 / voiture 71,68 / lapin 55,85 / lapin 53,72 / dino 33,55 / dino 30,83 / dino 37,79 / dino 38,35 / 2 souris 70,13 / hibou 21,78 / hexagones abeille ≈ 10 g pièce (≥ 3, vidéo coupée). Doublon : 4C406FC8 = 2E5E8979 (lapin 55,85) |
 | 05/12 | RANGEMENT | toutes les vidéos de savons moulés sont dans partage/formes/videos/ (copies légères 720p, sans son, 24 Mo au lieu d environ 430 Mo) ; originaux retirés de rushes/ |
 | 05/12 | 15 vidéos (pâte noire + suite hexagones abeille), copies légères dans partage/formes/videos/ | doublon : 767F4F1A = 2AAE62B9 (hexagones) |
+| 05/12 | 14 vidéos (pâte noire suite + pâte rose), copies légères dans partage/formes/videos/ | doublons : 50A8CFF8 = AFDDAC54 ; 027C5A31 = 69F5A9C4 |
