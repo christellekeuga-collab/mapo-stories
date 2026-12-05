@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Montage — Rapport d'observation n° 004 : Le temps qui manque.
 
-Mini-série en 3 épisodes courts, publiés le même jour (12h, 18h, 21h).
+Mini-série en 3 épisodes courts, publiés le même jour.
 Chaque épisode : un clip Canva (H3 Max) recadré en 1080x1920, sous-titres,
 bandeau « RAPPORT 004 · PARTIE X/3 », puis :
-  - parties 1 et 2 : brouillage + écran « TRANSMISSION INTERROMPUE » et l'heure de la suite ;
-  - partie 3 : noir, carton final et annonce de la prochaine anomalie.
+  - parties 1 et 2 : coupure nette au milieu de la phrase (brouillage, noir, silence), sans texte ;
+  - partie 3 : noir et carton final.
 """
 import os, subprocess
 
@@ -18,7 +18,7 @@ W, H, FPS = 1080, 1920, 30
 # segs : portions du clip conservées (secondes, temps du clip). Sous-titres en temps du clip.
 PARTS = [
     dict(n=1, clip="clip1.mp4", segs=[(1.2, 13.4)],
-         out="rapport-004-partie-1-sur-3.mp4", next="PARTIE 2 · 18H00",
+         out="rapport-004-partie-1-sur-3.mp4", next=True,
          subs=[(1.64, 2.75, "Anomalie détectée."),
                (3.12, 6.00, "En décembre, les humains répètent\\Ntous la même phrase."),
                (6.40, 7.70, "« Je n'ai pas le temps. »"),
@@ -26,7 +26,7 @@ PARTS = [
                (11.55, 13.40, "Le résultat…")]),
     # partie 2 : on retire 2,2 s de silence pendant que l'Observateur se retourne
     dict(n=2, clip="clip2.mp4", segs=[(0.0, 9.7), (11.9, 14.9)],
-         out="rapport-004-partie-2-sur-3.mp4", next="PARTIE 3 · 21H00",
+         out="rapport-004-partie-2-sur-3.mp4", next=True,
          subs=[(0.00, 1.70, "Ils courent entre les magasins."),
                (1.96, 3.20, "Ils annulent un café."),
                (3.56, 4.70, "Ils reportent un appel."),
@@ -43,10 +43,10 @@ PARTS = [
                (8.00, 11.80, "Combien de secondes faudrait-il\\Npour appeler quelqu'un qui vous attend ?")]),
 ]
 
-CUT = 3.0     # écran « transmission interrompue »
+CUT = 0.7     # coupure nette : noir et silence, sans texte
 GLITCH = 0.4  # brouillage avant la coupure
 BLACK = 1.0   # noir avant le carton final
-CARD = 3.2    # carton final
+CARD = 2.5    # carton final
 
 
 def run(cmd):
@@ -114,10 +114,7 @@ def build(p):
     tail = os.path.join(WORK, f"p{n}_tail.mp4")
     if p["next"]:
         tdur = CUT
-        aud = (f"anoisesrc=d=0.22:c=white:a=0.25,highpass=f=900[nz];"
-               f"sine=f=1200:d=0.12,volume=0.30,apad=pad_dur=0.10[b1];sine=f=600:d=0.30,volume=0.28[b2];"
-               f"[b1][b2]concat=v=0:a=1,adelay=350|350[bp];"
-               f"[nz][bp]amix=inputs=2:normalize=0,aformat=channel_layouts=stereo,apad=whole_dur={tdur}")
+        aud = f"anullsrc=r=48000:cl=stereo,atrim=0:{tdur}"
     else:
         tdur = BLACK + CARD
         aud = (f"sine=f=1320:d=0.09,volume=0.35,apad=pad_dur=0.06[a];sine=f=1760:d=0.14,volume=0.30[b];"
@@ -135,25 +132,18 @@ def build(p):
 
     # 3) incrustations
     ev = list(STYLES)
-    ev.append(f"Dialogue: 1,{ts(0)},{ts(dur)},Hud,,0,0,0,,{{\\fad(150,150)}}{RED}●{BLUE}  RAPPORT 004 · PARTIE {n}/3")
+    ev.append(f"Dialogue: 1,{ts(0)},{ts(dur)},Hud,,0,0,0,,{{\\fad(150,150)}}{RED}●{BLUE}  RAPPORT 004 · {n}/3")
     for s, e, txt in p["subs"]:
         a, b = to_out(s), min(to_out(e), dur)
         if b > a:
             ev.append(f"Dialogue: 0,{ts(a)},{ts(b)},Sub,,0,0,0,,{{\\fad(60,100)}}{txt}")
     t0 = dur
-    if p["next"]:
-        ev.append(f"Dialogue: 0,{ts(t0 + 0.15)},{ts(t0 + CUT)},Big,,0,0,0,,"
-                  f"{{\\fad(80,0)\\pos({W // 2},{H // 2 - 50})}}{RED}●{{\\c&HFFFFFF&}} TRANSMISSION INTERROMPUE")
-        ev.append(f"Dialogue: 0,{ts(t0 + 0.7)},{ts(t0 + CUT)},Small,,0,0,0,,"
-                  f"{{\\fad(120,0)\\pos({W // 2},{H // 2 + 40})}}SUITE : {p['next']}")
-    else:
+    if not p["next"]:
         c = t0 + BLACK
         ev.append(f"Dialogue: 0,{ts(c)},{ts(c + CARD)},Big,,0,0,0,,{{\\fad(120,0)\\pos({W // 2},{H // 2 - 70})}}"
                   "RAPPORT D'OBSERVATION N° 004")
         ev.append(f"Dialogue: 0,{ts(c + 0.35)},{ts(c + CARD)},Small,,0,0,0,,{{\\fad(120,0)\\pos({W // 2},{H // 2 + 10})}}"
                   "FIN DE TRANSMISSION.")
-        ev.append(f"Dialogue: 0,{ts(c + 1.3)},{ts(c + CARD)},Small,,0,0,0,,{{\\fad(100,0)\\pos({W // 2},{H // 2 + 170})}}"
-                  f"{RED}●{BLUE}  PROCHAINE ANOMALIE DÉTECTÉE.")
     ass = os.path.join(WORK, f"p{n}.ass")
     open(ass, "w", encoding="utf-8").write("\n".join(ev) + "\n")
 
