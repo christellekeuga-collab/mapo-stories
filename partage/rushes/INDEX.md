@@ -38,3 +38,4 @@
 | 05/12 | 2026-12-05_figurine-tracteur-pesee.mov | figurine tracteur : 72,05 g |
 | 05/12 | 2026-12-05_figurine-combi-pesee.mov | figurine combi (van) : 105,26 g |
 | 05/12 | doublons reçus, non ajoutés | 6DEF8788.mov = brut des 8 macarons Miel (0 → 130,56 g) ; video_restaure_2.mp4 = déjà reçu le 04/12 |
+| 05/12 | lot3 (15 vidéos, `2026-12-05_lot3-*.mov`) | figurines pesées une par une, gamme non dite : camion 80,47 / camion 75,82 / tracteur 72,08 / tracteur 76,62 / moto 71,93 / voiture 71,68 / lapin 55,85 / lapin 53,72 / dino 33,55 / dino 30,83 / dino 37,79 / dino 38,35 / 2 souris 70,13 / hibou 21,78 / hexagones abeille ≈ 10 g pièce (≥ 3, vidéo coupée). Doublon : 4C406FC8 = 2E5E8979 (lapin 55,85) |

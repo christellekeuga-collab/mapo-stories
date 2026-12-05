@@ -19,3 +19,12 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | figurines-coeurs-pesee.mov | Douceur | cœur avec inscription | 2 | 29,98 / 30,95 g | |
 | 05/12 | figurine-tracteur-pesee.mov | Douceur | tracteur | 1 | 72,05 g | |
 | 05/12 | figurine-combi-pesee.mov | Douceur | combi (van) | 1 | 105,26 g | |
+| 05/12 | lot3-camion-80g / camion-76g | ? | camion | 2 | 80,47 / 75,82 g | |
+| 05/12 | lot3-tracteur-72g / tracteur-77g | ? | tracteur | 2 | 72,08 / 76,62 g | 72,08 g proche du tracteur Douceur (72,05 g) : même pièce ou autre ? |
+| 05/12 | lot3-moto-72g | ? | moto | 1 | 71,93 g | |
+| 05/12 | lot3-voiture-72g | ? | voiture | 1 | 71,68 g | |
+| 05/12 | lot3-lapin-56g / lapin-54g | ? | lapin | 2 | 55,85 / 53,72 g | |
+| 05/12 | lot3-dino ×4 | ? | dinosaure | 4 | 33,55 / 30,83 / 37,79 / 38,35 g | |
+| 05/12 | lot3-souris-x2 | ? | souris | 2 | 70,13 g (37,23 + 32,90) | |
+| 05/12 | lot3-hibou-22g | ? | hibou | 1 | 21,78 g | |
+| 05/12 | lot3-hexagones-abeille | ? | hexagone abeille (fond miel) | ≥ 3 (vidéo coupée) | ≈ 10 g pièce | nombre total à donner |
