@@ -27,8 +27,8 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | lot3-dino ×4 | Calendula | dinosaure | 4 | 33,55 / 30,83 / 37,79 / 38,35 g | |
 | 05/12 | lot3-souris-x2 | Calendula | souris | 2 | 70,13 g (37,23 + 32,90) | |
 | 05/12 | lot3-hibou-22g | Calendula | hibou | 1 | 21,78 g | |
-| 05/12 | lot3-hexagones-abeille | Calendula | hexagone abeille (fond miel) | ≥ 3 (vidéo coupée) | ≈ 10 g pièce | nombre total à donner |
-| 05/12 | lot3-hexagones-abeille-suite | Calendula (à confirmer pour les hexagones) | hexagone abeille / nid-d'abeilles | ≈ 10 estimés (à confirmer) | 103,89 g au total | suite de la vidéo coupée (démarre à 38,46 g) |
+| 05/12 | lot3-hexagones-abeille | Miel·Avoine·Chèvre | hexagone abeille (fond miel) | ≥ 3 (vidéo coupée) | ≈ 10 g pièce | nombre total à donner |
+| 05/12 | lot3-hexagones-abeille-suite | Miel·Avoine·Chèvre | hexagone abeille / nid-d'abeilles | ≈ 10 estimés (à confirmer) | 103,89 g au total | suite de la vidéo coupée (démarre à 38,46 g) |
 | 05/12 | noir-camion-73g / camion-79g / camion-65g | Charbon | camion | 3 | 73,26 / 79,02 / 65,36 g | |
 | 05/12 | noir-bus-83g / bus-68g | Charbon | bus | 2 | 82,58 / 67,50 g | |
 | 05/12 | noir-combi-107g | Charbon | combi (van) | 1 | 106,76 g | |
@@ -51,7 +51,7 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | rose-vue-ensemble-1/2, rose-animaux-1/2 | Karité · Lait de coco (rose) | vue d'ensemble sans balance : voitures, camions, moto, combi, lapin, ours, coquillage, dauphin, hibou | à compter | — | reçue 2 fois (027C5A31) |
 | 05/12 | rose-bus-engin-ourson | Karité · Lait de coco (rose) | bus + engin de chantier + petit ours | 3 | 80,42 / 69,83 / 26,97 g | reçue 2 fois (7CAC48CB) |
 | 05/12 | macarons-marbres-gris-x7 | Tamanu | macaron | 7 | 106,05 g ; ≈ 15,1 g pièce | reçue 2 fois (07CDBE40) |
-| 05/12 | macarons-creme-x2 | ? (crème) | macaron | 2 | 31,92 g (16,47 + 15,45) | |
+| 05/12 | macarons-creme-x2 | Miel·Avoine·Chèvre | macaron | 2 | 31,92 g (16,47 + 15,45) | |
 | 05/12 | blanc-combi-100g | Kokum | combi (van) | 1 | 100,42 g | reçue 2 fois (0236C939) |
 | 05/12 | blanc-coeur-ours-hexagone | Kokum | cœur à inscription + petit ours + hexagone | 3 | 29,14 / 25,88 / 9,02 g | |
 | 05/12 | blanc-etoile-25g | Kokum | étoile | 1 | 24,54 g | |
