@@ -42,3 +42,4 @@
 | 05/12 | RANGEMENT | toutes les vidéos de savons moulés sont dans partage/formes/videos/ (copies légères 720p, sans son, 24 Mo au lieu d environ 430 Mo) ; originaux retirés de rushes/ |
 | 05/12 | 15 vidéos (pâte noire + suite hexagones abeille), copies légères dans partage/formes/videos/ | doublon : 767F4F1A = 2AAE62B9 (hexagones) |
 | 05/12 | 14 vidéos (pâte noire suite + pâte rose), copies légères dans partage/formes/videos/ | doublons : 50A8CFF8 = AFDDAC54 ; 027C5A31 = 69F5A9C4 |
+| 05/12 | rose-bus-engin-ourson.mp4 (formes/videos) | pâte rose : bus 80,42 / engin 69,83 / ours 26,97 g. Doublon 33454ACD = 7CAC48CB |

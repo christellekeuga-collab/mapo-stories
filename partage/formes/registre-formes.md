@@ -49,3 +49,4 @@ Décisions provisoires déjà annoncées (à revoir quand tout est reçu) : vent
 | 05/12 | rose-voiture-77g | ? (pâte rose) | voiture | 1 | 76,95 g | |
 | 05/12 | rose-combi-103g | ? (pâte rose) | combi (van) | 1 | 102,71 g | |
 | 05/12 | rose-vue-ensemble-1/2, rose-animaux-1/2 | ? (pâte rose) | vue d'ensemble sans balance : voitures, camions, moto, combi, lapin, ours, coquillage, dauphin, hibou | à compter | — | reçue 2 fois (027C5A31) |
+| 05/12 | rose-bus-engin-ourson | ? (pâte rose) | bus + engin de chantier + petit ours | 3 | 80,42 / 69,83 / 26,97 g | reçue 2 fois (7CAC48CB) |
