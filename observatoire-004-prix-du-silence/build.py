@@ -49,6 +49,13 @@ PARTS = [
                (10.70, 11.80, "Ils partagent une table."),
                (12.40, 13.35, "Pas leurs pensées."),
                (14.10, 15.08, "Et pourtant…")]),
+    dict(n=4, clip="clip4.mp4", segs=[(0.0, 15.08)],
+         out=f"observatoire-{NUM}-le-prix-du-silence-4-sur-4.mp4", next=None,
+         subs=[(0.00, 2.70, "… pourtant, une main s'est posée\\Nsur une épaule."),
+               (3.50, 6.40, "Quelqu'un a débarrassé avec l'autre,\\Nsans un mot."),
+               (7.15, 8.95, "Le silence n'est pas\\Nl'absence d'amour."),
+               (9.65, 10.90, "Mais il a un prix."),
+               (11.70, 14.60, "Quelle phrase gardez-vous\\Npour un autre jour ?")]),
 ]
 
 CUT = 0.5     # coupure nette : noir et silence, sans texte

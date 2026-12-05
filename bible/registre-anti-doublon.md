@@ -18,14 +18,29 @@
 - **Question** : « Pour qui sourient-ils ? »
 - **Fin** : « Si personne ne pouvait voir vos fêtes… Vous autoriseriez-vous à ne pas être heureux ? »
 
+### Rapport 003 — Le temps qui manque (publication le 5 déc. 2026, 3 épisodes)
+- **Sujet** : le temps ; « Je n'ai pas le temps ».
+- **Scènes clés** : magasins, café annulé, appel reporté, écrans le soir.
+- **Révision** : ce qui manque, c'est le courage de donner son temps à ce qui compte.
+- **Fin** : « Vous, en ce moment… vous êtes en train de faire défiler. Combien de secondes faudrait-il pour appeler quelqu'un qui vous attend ? »
+- **Procédé** : l'Observateur fait face à l'objectif → le « premier regard caméra » n'est plus disponible.
+
+### Rapport 004 — Le prix du silence (publication le 6 déc. 2026, 4 épisodes)
+- **Sujet** : les non-dits en famille.
+- **Scènes clés** : phrase coupée « Il faudrait peut-être qu'on parle de… / Pas aujourd'hui », télévision dont on monte le son, cadeau tendu sans un regard, question sur la météo, main sur l'épaule, vaisselle faite ensemble, bougie qui s'éteint.
+- **Révision** : le silence n'est pas l'absence d'amour, mais il a un prix.
+- **Fin** : « Quelle phrase gardez-vous pour un autre jour ? »
+- **Procédés** : répliques citées par l'Observateur ; accroche « PAROLE INTERROMPUE » ; formule « J'ai d'abord cru… Mais… ».
+
 ## Procédés déjà usés
 
 - **Fin en « Si personne ne… »** : utilisée dans 001 ET 002. **Interdite désormais.**
 - **Ouverture sur la Terre qui tourne** : 001 (cause probable de l'abandon à 0:01). **Interdite en ouverture.**
 - Formules récurrentes « J'avais donc mal interprété… » et « Mais une question demeure » : déjà dans 001 et 002. **À ne plus utiliser telles quelles.**
 - Thèmes « écrans, photos, publications » : appartiennent à 002.
+- Fin qui s'adresse au spectateur en « Vous… » : 003 et 004. Varier pour 005 et 006.
+- Bougie qui s'éteint en dernier plan : 004.
 
 ## Fabriqués mais NON publiés
 
 - **003 — Les valeurs à géométrie variable** (97 s) : **ne pas publier**. Trop long, et sa fin (« Si personne ne vous regardait… ») serait la 3e fin en « Si personne ne… ». Ses images (allée déneigée, plat déposé devant une porte, femme à la fenêtre) peuvent servir de matière, pas son texte.
-- **004 — Le temps qui manque** (3 épisodes) : format court validé ; statut de publication à décider.
