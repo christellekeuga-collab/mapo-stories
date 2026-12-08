@@ -14,5 +14,5 @@ Sources :
 **Étiquetage 50 g des minis TERMINÉ** : Kokum 32 · Charbon 25 · Calendula 29.
 
 ## Erreurs relevées
-- La fiche Shopify du Mini Peau nette dit « Charbon 108 g + Tamanu 50 g » : c'est INVERSÉ. La composition réelle est Tamanu + Charbon 50 g, à corriger dans Shopify (par Christelle ou l'autre conversation).
+- Fiche Shopify du Mini Peau nette CORRIGÉE le 08/12 (à la demande de Christelle) : titre « savon Tamanu 100 g + Charbon 50 g », contenu « Tamanu (au moins 100 g) + Charbon (50 g) », poids « au moins 150 g ». Adresse de la page inchangée, pour ne pas casser les liens déjà publiés.
 - Le plan du 04/12 prévoyait 50 minis Douceur, 44 Peau nette et 29 Éclat (calculés d'après le stock de gros savons). La boutique en vend 25 de chaque. L'étiquetage suit la boutique (25). On en étiquette davantage seulement si on augmente le stock en ligne.
