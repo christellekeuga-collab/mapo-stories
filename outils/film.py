@@ -20,7 +20,7 @@ CLASSIF = ns.get("CLASSIF", "FIN DE TRANSMISSION.")
 run = ns["run"]
 GL = 0.25  # brouillage de transition entre épisodes
 
-pieces, subs, t0 = [], [], 0.0
+pieces, subs, tags, t0 = [], [], [], 0.0
 for i, p in enumerate(PARTS):
     segs = p["segs"]; dur = sum(b - a for a, b in segs)
     def to_out(t, segs=segs):
@@ -52,6 +52,9 @@ for i, p in enumerate(PARTS):
     for s, e, txt in p["subs"]:
         a, b = to_out(s), min(to_out(e), dur)
         if b > a: subs.append((t0 + a, t0 + b, txt))
+    for s, e, txt in p.get("tags", []):  # étiquettes incrustées (montage)
+        a, b = to_out(s), min(to_out(e), dur)
+        if b > a: tags.append((t0 + a, t0 + b, txt))
     t0 += dur
 
 # noir + carton final
@@ -73,6 +76,8 @@ ev.append(f"Dialogue: 1,{ts(0)},{ts(t0)},Hud,,0,0,0,,{{\\fad(150,150)}}{RED}●{
 hook = PARTS[0].get("hook")
 if hook:
     ev.append(f"Dialogue: 2,{ts(0)},{ts(1.6)},Hook,,0,0,0,,{{\\fad(0,200)\\pos({W // 2},{int(H * 0.30)})}}{RED}●{{\\c&HFFFFFF&}} {hook}")
+for a, b, txt in tags:
+    ev.append(f"Dialogue: 3,{ts(a)},{ts(b)},Big,,0,0,0,,{{\\fad(150,150)\\pos({W // 2},{int(H * 0.46)})\\bord6\\fs52}}{txt}")
 for a, b, txt in subs:
     ev.append(f"Dialogue: 0,{ts(a)},{ts(b)},Sub,,0,0,0,,{{\\fad(60,100)}}{txt}")
 c = t0 + BLACK

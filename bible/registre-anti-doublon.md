@@ -51,3 +51,10 @@
 ## Fabriqués mais NON publiés
 
 - **003 — Les valeurs à géométrie variable** (97 s) : **ne pas publier**. Trop long, et sa fin (« Si personne ne vous regardait… ») serait la 3e fin en « Si personne ne… ». Ses images (allée déneigée, plat déposé devant une porte, femme à la fenêtre) peuvent servir de matière, pas son texte.
+
+## Rapport 006 — L'expérience finale (publié en fin de saison, à relire avant toute suite)
+
+- **Sujet** : un geste anonyme (écharpe nouée à un banc, puis gants accrochés à un abribus) ; l'Observateur change de méthode puis découvre qu'il est lui-même observé.
+- **Procédés** : étiquette kraft incrustée au montage (« Pour vous, si vous avez froid. ») ; renversement par l'écran (l'Observateur vu de dos) ; fin sur une affirmation, pas une question au spectateur.
+- **Fin** : « Je commence à douter de cette hypothèse » suivi du carton « DOSSIER : TOUJOURS OUVERT ». Ne plus réutiliser la formule « dossier ouvert » comme chute.
+- **Écart avec le script v2.0** : pas de lettre manuscrite (déjà dans 001), pas de bilan des quatre rapports en ouverture.

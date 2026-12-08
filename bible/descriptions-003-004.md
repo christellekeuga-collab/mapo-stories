@@ -19,3 +19,8 @@ Conseils : épingler en commentaire le lien de l'épisode précédent ; ranger l
 « Derrière chaque fête, il y a des gens qu'on croise sans les voir. L'Observateur les a regardés. 👁️ Rapport 005
 Qui a rendu votre dernière fête possible ? Connaissez-vous son prénom ? »
 #lobservatoirehumain #noel #scifi #pourtoi
+
+## Rapport 006 — L'expérience finale (lun. 8 déc., 19h30, film complet, fin de saison)
+« J'ai commencé cette expérience pour comprendre les humains. Je la termine avec une question que je n'avais pas prévue. 👁️ Rapport 006
+Un geste que personne ne connaîtra jamais a-t-il moins de valeur ? »
+#lobservatoirehumain #noel #scifi #pourtoi
