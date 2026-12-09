@@ -19,3 +19,14 @@
   - 50 g : Curcuma 93 · Kokum 57 · Charbon 21 · Tamanu 17 · Calendula 0
   - 120 g : Charbon 1 · Curcuma 1 · Tamanu 0 (le reste part en Duo)
   - Poids Plume seuls : 0 partout (tout est dans les coffrets)
+
+## Metricool : reprise le 09/12 (abonnement réglé)
+Bloqués du 06 au 08/12 (« limite du compte »), reprogrammés :
+- 09/12 18:00 Reel « Trois cadeaux » IG + TikTok (resté en attente, part normalement)
+- 09/12 20:30 Story Mini coffrets 9,90 €
+- 10/12 12:00 Story « Pour qui, ce coffret ? »
+- 10/12 18:00 Reel « Préparé à la main » IG + TikTok
+- 11/12 18:00 Reel « Douceur. Éclat. Peau nette » IG + TikTok (mention « envoi dès le 9/12 » retirée)
+- 12/12 18:00 Carrousel TikTok « Trois mini coffrets »
+Non reprogrammé : Story « J-10 » (datée du 07/12, plus juste).
+Rien de programmé après le 12/12 : il faut les photos Cocon et Surprise montés.
