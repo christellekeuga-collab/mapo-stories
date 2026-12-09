@@ -30,3 +30,8 @@ Bloqués du 06 au 08/12 (« limite du compte »), reprogrammés :
 - 12/12 18:00 Carrousel TikTok « Trois mini coffrets »
 Non reprogrammé : Story « J-10 » (datée du 07/12, plus juste).
 Rien de programmé après le 12/12 : il faut les photos Cocon et Surprise montés.
+
+## 09/12 — Livraison France réglée dans Shopify (Boxtal installé)
+- Point relais Mondial Relay : 4,90 € jusqu'à 34,99 € ; offert dès 35 €.
+- Colissimo domicile : 7,90 € jusqu'à 54,99 € ; offert dès 55 €.
+- Belgique, Espagne, Suisse : inchangés.
