@@ -63,3 +63,4 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - Rythme : 3 Reels par semaine. Stories = rappel, pas remplissage.
 - Corrections prioritaires : (1) publication du 08/11 à vérifier (beurre corporel, groupe de volontaires, offre 3e offert) ; (2) publication du 12/11 : fausse rareté et « 6 semaines de cure », publiée deux fois ; (3) publications 04 à 10/12 avec prix et « lien en bio » : déjà sorties, non modifiables avec les outils disponibles.
 - En attente : confirmation écrite de l'existence des trois éléments du 08/11. TikTok à connecter à Windsor pour mesurer.
+- Confirmé par Christelle (11/12) : le beurre corporel fouetté à froid (en développement), le groupe de volontaires et l'offre « 2 savons achetés = le 3e offert » existent. Le post du 08/11 n'est donc pas une information fausse ; sa conformité reste à revoir pour toute réutilisation (pas de promesse d'effet).
