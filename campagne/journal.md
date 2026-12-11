@@ -71,3 +71,4 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - **Doublons** : fin de vidéo « MÂ PÔ · Sussargues » utilisée par R7b (13/12). R14 la reprenait : corrigé en « Ouvert, déjà offert. » (R14 non programmé).
 - **R14** : fichier `reels/R14_ouvrir-doucement.mp4`, source Drive `coffret-fenetre-ouverture-karite-calendula-miel_5399`, son Son 1. Non programmé, non publié.
 - **Sur décision en attente** : programmer R14 (date et légende à valider) ; visuel du 16/12 (S6) ; retrait ou non du post 10/12 avec prix.
+- **11/12 23 h 42 : R14 programmé** le 16/12 à 18 h, Instagram (id 464613742, uuid 7735481009259038612) et TikTok (id 464613773, uuid -4350964538379910289). Légende : « On l'ouvre comme une lettre. Tu gardes lequel pour toi ? » + hashtags. Son 1, fin « Ouvert, déjà offert. ». **Collision :** R9 est aussi programmé le 16/12 à 18 h (IG et TikTok) ; à décider si l'un des deux doit bouger.
