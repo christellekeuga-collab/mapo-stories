@@ -42,3 +42,7 @@ Une nouvelle idée (de Christelle ou d'un autre outil) n'est pas appliquée d'of
 - Publication automatique via Metricool (Instagram : Reels, Stories ; TikTok : vidéos, carrousels). Médias hébergés dans ce dépôt public (`reels/`, `stories/`, `tiktok/`, `photos/`).
 - Christelle valide : nouveaux prix, mises en ligne Shopify, offres. Elle publie elle-même les Stories avec sticker lien.
 - Respecter son énergie : demander peu, une chose à la fois, la plus utile d'abord.
+
+## Répétition (consigne de Christelle, 11/12)
+- Jamais deux fois la même phrase, légende ou fin de vidéo dans la même semaine, et jamais deux fois tout court. Vérifier `campagne/phrases-utilisees.md` avant toute création.
+- Quand une règle de la charte s'applique (répétition, prix, « fait à la main », fausse rareté, son), l'appliquer directement, puis informer Christelle. Ne pas demander la permission pour appliquer la charte.
