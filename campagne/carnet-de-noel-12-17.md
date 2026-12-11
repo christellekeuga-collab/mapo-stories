@@ -14,4 +14,4 @@ Aucun prix, aucun claim, aucun effet promis. Dates réelles uniquement.
 | 17/12 · J-0 | « Aujourd'hui. » / « Dernière commande aujourd'hui. » | `photos/mini-coffret-douceur-savons-nus.jpg` | OK (date réelle) |
 
 **Si la coupe du 15/12 n'est pas utilisable :** remplacer par une photo, sans changer le texte.
-**Statut :** rédigé, non programmé, non publié. En attente de validation de Christelle.
+**Statut :** validé par Christelle le 11/12. Non programmé (elle poste les Stories elle-même). Le visuel du 15/12 reste à vérifier avant emploi.
