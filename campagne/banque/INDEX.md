@@ -36,3 +36,33 @@ Vérification par empreinte MD5 : 4 des 16 fichiers étaient déjà reçus (éca
 | V26_douceur-coffret-kraft.mp4 | Coffret Douceur sur kraft, 15 s | faible (-48 dB) | normalisé |
 | V27_kraft-sachets-tamanu.mp4 | Sachets et Tamanu sur kraft | faible (-58 dB) | normalisé, à compléter par du piano si besoin |
 | V28_douceur-coffret-bref.mp4 | Coffret Douceur, bref | faible (-54 dB) | normalisé |
+
+## Lot du 11/12 (suite, lot 3)
+Vérification par empreinte MD5 : 0 doublon exact sur les 15 fichiers. Vérification visuelle par planches de contact : 4 quasi-doublons écartés.
+
+**Écartés :**
+- `25681b91` : même durée que `20f1f17d` (8,4 s), résolution plus basse. Gardé `20f1f17d`.
+- `d04c575b` : même durée que `7fed41e2` (9,5 s), même son. Gardé `7fed41e2`.
+- `8f27e0df` : même durée que `7a0b4268` (15 s). Gardé `7a0b4268`.
+- `4efeeaac` : aucune piste son. Exclu, la charte interdit les vidéos muettes.
+
+**Gardés :**
+
+| Fichier | Contenu (d'après la planche de contact) | Son | Statut |
+|---|---|---|---|
+| V29_peau-nette-charbon-tamanu-sachet.mp4 | Coffret Peau nette, plan rapproché, 8,4 s | très faible à l'origine (-62 dB), normalisé | utilisable en fond sonore, à écouter |
+| V30_coffret-kraft-main.mp4 | Coffret sur kraft, passage de main, 7,2 s | faible (-59 dB), normalisé | utilisable |
+| V31_coffret-kraft-plan-court.mp4 | Coffret sur kraft, plan court, 7,8 s | très faible (-64 dB), normalisé | à compléter par du piano Son 2 |
+| V32_coffret-kraft-plan-tissu.mp4 | Coffret sur tissu crème, lumière de côté, 9,5 s | faible (-55 dB), normalisé | utilisable |
+| V33_coffret-bref-fenetre.mp4 | Coffret à fenêtre, très bref, 2,8 s | correct (-54 dB), normalisé | court, en coupure seulement |
+| V34_douceur-montage-restaure.mp4 | Coffret Douceur, montage restauré, 6,5 s | faible (-54 dB), normalisé | **à vérifier** : possible doublon d'un montage précédent |
+| V35_coffret-tissu-lent-15s.mp4 | Coffret Éclat/Curcuma sur tissu, plan lent, 15 s | faible (-57 dB), normalisé | utilisable, couper au besoin |
+| V36_coffrets-kraft-ardoise.mp4 | Coffrets sur kraft et ardoise, 10 s | faible (-52 dB), normalisé | utilisable |
+| V37_coffret-douceur-chaussette.mp4 | Coffret Douceur, chaussette de rangement, 8,5 s | faible (-53 dB), normalisé | utilisable |
+| V38_eclat-sequence-courte.mp4 | Coffret Éclat, séquence courte, 7,2 s | très faible (-60 dB), normalisé | **à vérifier** : possible doublon de `Mapo_Eclat_sequence2` |
+| V39_eclat-curcuma-kraft-10s.mp4 | Coffret Éclat et Curcuma sur kraft, 10,6 s | très faible (-60 dB), normalisé | utilisable, piano Son 2 conseillé |
+
+**Limite :** les descriptions viennent des planches de contact (images), pas d'une écoute. Le son n'a pas pu être écouté ici. Netteté et son à confirmer à l'écoute.
+
+**Photo gardée :**
+- IMG_6154_peau-nette-tamanu-ardoise.jpg : coffret Peau nette (charbon + tamanu) sur ardoise, savon Tamanu visible par la fenêtre. Nouveau : aucune correspondance visuelle vérifiée dans nos publications, mais la comparaison n'a pas été faite contre les Stories.
