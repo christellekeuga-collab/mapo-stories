@@ -23,7 +23,7 @@ Fichiers optimisés (1080 px, son normalisé à -18 LUFS pour les clips). Source
 - **Drive :** je ne peux pas déposer de fichiers binaires dans le Drive avec mes outils. Ce dossier est dans le dépôt GitHub, branche `claude/dreamy-einstein-kaoviw`. Si vous voulez le même classement dans le Drive, il faut le téléverser depuis votre téléphone ou votre ordinateur.
 
 ## Lot du 11/12 (suite)
-Vérification par empreinte MD5 : 4 des 16 fichiers étaient déjà reçus (écartés). Parmi les 12 restants, 2 paires sont identiques à la durée et au son près (9/10 et 11/12) : une seule de chaque paire est gardée, V28 et V26.
+Vérification par empreinte MD5 : 4 des 16 fichiers étaient déjà reçus (écartés). Parmi les 12 restants, 3 sont des doublons probables (même durée et même son, images semblables) : `9b4bd66c` (de `f13aedd9`), `65af1856` et `6a7633a7` (même durée, même son). Seul `f13aedd9` est gardé, en V28 ; les deux autres sont écartés. Les 8 autres sont en V20 à V27.
 
 | Fichier | Contenu | Son | Statut |
 |---|---|---|---|
