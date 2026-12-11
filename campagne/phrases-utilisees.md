@@ -3,7 +3,8 @@
 Règle : une phrase à l'écran ou une légende ne revient jamais deux fois. Avant d'écrire, vérifier ici.
 
 ## Phrases à l'écran
-- « Pour quelqu'un. » : carnet J-5 (Story 12/12), R7 (début)
+- « Vous n’rrivez jamais à trouver le bon cadeau. » : carnet J-5 (Story 12/12, remplacée le 11/12)
+- « Pour quelqu'un. » : R7 (début)
 - « Pour celle qui pense à tout le monde. » : carnet J-4 (Story 13/12)
 - « Pour celle dont la peau tire dès les premiers froids. » : carnet J-3 (Story 14/12)
 - « Coupé à la main. » : carnet J-2 (Story 15/12)
