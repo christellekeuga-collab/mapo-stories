@@ -35,6 +35,13 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - `stories/S6_j-10.jpg` : Story déjà publiée. Utilisée au 16/12 du carnet : **à remplacer**.
 - Plan de coupe du 15/12 (rush Drive `savons-coupes-plan-large-atelier_5350`) : **non vérifié** (son, lumière, publication).
 
+## Audit des doublons du carnet (11/12)
+- Photos `photos/mini-coffret-eclat`, `-douceur`, `-peau-nette`, `-douceur-savons-nus` : créées le 02/12 (commits « Photo produit »). Aucun commit ne dit qu'elles ont été publiées. **Publication non prouvée.**
+- `stories/S6_j-10.jpg` : créée dans le commit « Stories de la semaine du 2 au 7/12 ». **Probablement publiée, non confirmée.**
+- Windsor ne renvoie aucune Story depuis le 01/12 (les Stories expirent après 24 h) : **non concluant**.
+- Metricool renomme les fichiers à l'envoi : impossible de relier une publication à une photo du dépôt.
+- Conclusion : aucun doublon prouvé, mais aucune absence de doublon non plus. Un audit complet demande un inventaire des publications avec leurs images, que les outils ne fournissent pas.
+
 ## Stock et Drive
 - Drive : plus de 200 fichiers image et vidéo en première page. Les 10 vidéos reçues le 11/12 : 6 presque muettes (-61 à -65 dB), 4 avec son.
 - Aucun inventaire des images jamais publiées n'a été fait à ce jour.
