@@ -47,5 +47,5 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - Aucun inventaire des images jamais publiées n'a été fait à ce jour.
 
 ## Décisions en attente
-- Remplacer le visuel du 16/12 (S6) et les doublons du carnet : **en cours**, liste à valider avant publication.
+- Remplacer le visuel du 16/12 (S6) : **en attente de Christelle**. Je n'ai encore proposé aucun visuel de remplacement, parce que je ne peux pas prouver qu'un visuel du Drive n'a jamais été publié.
 - Retirer ou non la légende avec prix du 10/12 : **non demandé par Christelle**, ne rien faire sans demande.
