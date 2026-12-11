@@ -22,8 +22,8 @@ Règle : une phrase à l'écran ou une légende ne revient jamais deux fois. Ava
 ## Légendes
 - « Pour quelqu'un. Et si c'était pour toi ? » : R7 (IG et TikTok)
 - « Tu offres quoi à quelqu'un qui a déjà tout ? » : R8 (IG et TikTok)
-- « Un petit sachet, fermé à la main, dans chaque mini coffret. À qui tu l'offrirais ? » : Reel 11/12 (IG)
-- « Coupé à la main. Emballé pour quelqu'un. » : TikTok 12/12
-- « Pour celle qui offre toujours en dernier. À qui tu penses en le lisant ? » : R9 (IG et TikTok, 16/12)
+- « Un petit sachet, fermé à la main, dans chaque mini coffret. À qui tu l'offrirais ? » : Reel 11/12 (IG). Question « À qui tu l'offrirais ? » : ne plus reprendre.
+- « Coupé à la main. Emballé pour quelqu'un. Qui en recevra un cette année ? » : TikTok 12/12
+- « Pour celle qui offre toujours en dernier. Qui te vient en tête en le lisant ? » : R9 (IG et TikTok, 16/12)
 - « Le cadeau qui fait demander. Tu l'as trouvé où ? » : R10 (IG et TikTok, 18/12)
-- « Pour celle qui n'ose rien demander. » : R11 (IG et TikTok, 20/12)
+- « Pour celle qui n'ose rien demander. Cette année, qui pense à qui ? » : R11 (IG et TikTok, 20/12)
