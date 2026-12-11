@@ -64,3 +64,10 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - Corrections prioritaires : (1) publication du 08/11 à vérifier (beurre corporel, groupe de volontaires, offre 3e offert) ; (2) publication du 12/11 : fausse rareté et « 6 semaines de cure », publiée deux fois ; (3) publications 04 à 10/12 avec prix et « lien en bio » : déjà sorties, non modifiables avec les outils disponibles.
 - En attente : confirmation écrite de l'existence des trois éléments du 08/11. TikTok à connecter à Windsor pour mesurer.
 - Confirmé par Christelle (11/12) : le beurre corporel fouetté à froid (en développement), le groupe de volontaires et l'offre « 2 savons achetés = le 3e offert » existent. Le post du 08/11 n'est donc pas une information fausse ; sa conformité reste à revoir pour toute réutilisation (pas de promesse d'effet).
+
+## Vérification soir 11/12 (skill mapo-verification)
+- **Metricool, état réel** : publiés le 11/12 : Reel IG 18 h « Un petit sachet » (texte corrigé) et TikTok 18 h (ancien texte, publié). Programmés (non brouillon) : TikTok 12/12 18 h « Coupé à la main… », R7 13/12, R8 14/12 (IG et TikTok), R9 16/12, R10 18/12, R11 20/12 (IG et TikTok). Stories en brouillon : 11/12 12 h (463260895), 12/12 à 15/12 12 h (464481977, 464482042, 464482094, 464482134), 16/12 et 17/12 (464105998, 464106109). Aucune Story programmée.
+- **Windsor, 20/11 au 11/12** : 12 publications. Meilleures portées : rabotage 03/12 (1 691), balance 05/12 (1 152). Publication 10/12 « Préparé à la main… Coffrets dès 9,90 € » : 117 de portée, encore en ligne. 11/12 « Un petit sachet » : 111.
+- **Doublons** : fin de vidéo « MÂ PÔ · Sussargues » utilisée par R7b (13/12). R14 la reprenait : corrigé en « Ouvert, déjà offert. » (R14 non programmé).
+- **R14** : fichier `reels/R14_ouvrir-doucement.mp4`, source Drive `coffret-fenetre-ouverture-karite-calendula-miel_5399`, son Son 1. Non programmé, non publié.
+- **Sur décision en attente** : programmer R14 (date et légende à valider) ; visuel du 16/12 (S6) ; retrait ou non du post 10/12 avec prix.

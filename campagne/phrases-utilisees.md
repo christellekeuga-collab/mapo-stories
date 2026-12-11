@@ -29,4 +29,4 @@ Règle : une phrase à l'écran ou une légende ne revient jamais deux fois. Ava
 - « Le cadeau qui fait demander. Tu l'as trouvé où ? » : R10 (IG et TikTok, 18/12)
 - « Pour celle qui n'ose rien demander. Cette année, qui pense à qui ? » : R11 (IG et TikTok, 20/12)
 - « Ouvrir doucement, comme un cadeau. » : R14 (fenêtre Karité/Calendula/Miel, 9 s, non programmé, 11/12)
-- « MÂ PÔ · Sussargues » : fin de R14 (11/12)
+- « Ouvert, déjà offert. » : fin de R14 (11/12, remplace « MÂ PÔ · Sussargues » déjà utilisé en fin de R7b)
