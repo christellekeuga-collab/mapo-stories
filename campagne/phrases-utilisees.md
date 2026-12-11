@@ -31,3 +31,4 @@ Règle : une phrase à l'écran ou une légende ne revient jamais deux fois. Ava
 - « Ouvrir doucement, comme un cadeau. » : R14 (fenêtre Karité/Calendula/Miel, 9 s, non programmé, 11/12)
 - « Ouvert, déjà offert. » : fin de R14 (11/12, remplace « MÂ PÔ · Sussargues » déjà utilisé en fin de R7b)
 - « On l'ouvre comme une lettre. Tu gardes lequel pour toi ? » : légende R14 (16/12, IG et TikTok)
+- « Ce coffret ne sait pas encore pour qui il est. » et fin « Il attend quelqu'un. » : R15 (V37, 8,5 s, non programmé, 11/12)
