@@ -77,3 +77,4 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - **ig-viral** : lancé, mais non réalisable ici : le benchmark exige de lire les Reels de comptes concurrents sur Instagram, et je n'ai pas d'accès navigateur. Seules nos 12 publications (Windsor) peuvent servir de base.
 - **11/12 : R15 nettoyé** : recadrage sans les pieds de table, boîte entière visible, texte déplacé en bas. Non programmé.
 - **11/12 23 h 48 : R15 programmé sur TikTok seul**, 17/12 à 18 h (id 464619165, uuid 6509354150303711256). **Instagram refusé par Christelle** : la création a été annulée, rien n'est programmé sur Instagram. Ne pas relancer sans sa demande.
+- **11/12 23 h 49 : R15 programmé sur Instagram**, 17/12 à 18 h (id 464620262, uuid -4516056101812745630). Avec TikTok (id 464619165), R15 est maintenant sur les deux réseaux.
