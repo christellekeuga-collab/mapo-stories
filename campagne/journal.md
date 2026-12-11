@@ -75,3 +75,4 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - **11/12 : R14 passé à 17 h le 16/12**, Instagram (id 464614069) et TikTok (id 464614113). R9 reste à 18 h le 16/12.
 - **11/12 : R15 monté, non programmé** (`reels/R15_ce-coffret-ne-sait-pas.mp4`, source V37, Son 1). Accroche « Ce coffret ne sait pas encore pour qui il est. », fin « Il attend quelqu'un. ». **À vérifier :** le nom du fichier V37 dit « coffret Douceur », mais l'image montre un coffret Éclat/Curcuma : corriger l'index avant toute réutilisation.
 - **ig-viral** : lancé, mais non réalisable ici : le benchmark exige de lire les Reels de comptes concurrents sur Instagram, et je n'ai pas d'accès navigateur. Seules nos 12 publications (Windsor) peuvent servir de base.
+- **11/12 : R15 nettoyé** : recadrage sans les pieds de table, boîte entière visible, texte déplacé en bas. Non programmé.
