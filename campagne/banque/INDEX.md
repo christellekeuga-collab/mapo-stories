@@ -66,3 +66,14 @@ Vérification par empreinte MD5 : 0 doublon exact sur les 15 fichiers. Vérifica
 
 **Photo gardée :**
 - IMG_6154_peau-nette-tamanu-ardoise.jpg : coffret Peau nette (charbon + tamanu) sur ardoise, savon Tamanu visible par la fenêtre. Nouveau : aucune correspondance visuelle vérifiée dans nos publications, mais la comparaison n'a pas été faite contre les Stories.
+
+## Lot 4 (11/12, 3 fichiers reçus)
+Vérification par empreinte MD5 : 0 doublon exact contre les envois précédents.
+
+| Fichier | Contenu (d'après les planches de contact) | Son | Statut |
+|---|---|---|---|
+| V40_eclat-curcuma-tissu-marbre.mp4 | Coffret Éclat/Curcuma sur tissu blanc et marbre, 11,8 s | très faible à l'origine (-50 dB), normalisé | **proche de V35 et V39** : à comparer avant emploi |
+| V41_jardin-sachet-gant-court.mp4 | Jardin : pochon avec savon, puis gant de rangement tenu à la main, 3,5 s | audible (-30 dB), normalisé | utilisable en coupure ou en ouverture |
+| V42_coffret-curcuma-paysage-fond-flou.mp4 | Coffret Curcuma sur kraft et tissu, à l'origine en paysage, 11,1 s, fond flou | audible (-30 dB), normalisé | utilisable, fond flou pour le format vertical |
+
+**Limite :** les descriptions viennent des planches de contact. Le son et la netteté n'ont pas été écoutés ni vérifiés à l'œil sur écran.
