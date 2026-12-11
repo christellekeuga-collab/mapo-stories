@@ -57,3 +57,9 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 ## Décisions en attente
 - Remplacer le visuel du 16/12 (S6) : **en attente de Christelle**. Je n'ai encore proposé aucun visuel de remplacement, parce que je ne peux pas prouver qu'un visuel du Drive n'a jamais été publié.
 - Retirer ou non la légende avec prix du 10/12 : **non demandé par Christelle**, ne rien faire sans demande.
+
+## Validé par Christelle (11/12, audit)
+- Règle appliquée à toute nouvelle publication : une personne, un geste, une information ; sans prix, sans lien, sans fausse rareté.
+- Rythme : 3 Reels par semaine. Stories = rappel, pas remplissage.
+- Corrections prioritaires : (1) publication du 08/11 à vérifier (beurre corporel, groupe de volontaires, offre 3e offert) ; (2) publication du 12/11 : fausse rareté et « 6 semaines de cure », publiée deux fois ; (3) publications 04 à 10/12 avec prix et « lien en bio » : déjà sorties, non modifiables avec les outils disponibles.
+- En attente : confirmation écrite de l'existence des trois éléments du 08/11. TikTok à connecter à Windsor pour mesurer.
