@@ -42,6 +42,14 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - Metricool renomme les fichiers à l'envoi : impossible de relier une publication à une photo du dépôt.
 - Conclusion : aucun doublon prouvé, mais aucune absence de doublon non plus. Un audit complet demande un inventaire des publications avec leurs images, que les outils ne fournissent pas.
 
+## Inventaire visuel (11/12, comparaison d'empreintes d'images)
+- 23 publications Instagram (03/11 au 10/12) comparées aux images du dépôt. Miniatures récupérées via Windsor (`media_thumbnail_url`).
+- Correspondances fortes (distance 1 à 5) : rabotage (03/12), coulisses mini coffrets, balance (05/12), R5 (08/12). Ce sont les Reels déjà identifiés.
+- Distance 6 : miniature du 06/12 proche de `stories/S2_eclat.jpg`. À vérifier à l'œil.
+- **Aucune miniature publiée ne correspond aux quatre photos produit du carnet** (`mini-coffret-douceur`, `-peau-nette`, `-douceur-savons-nus`, `-eclat-v2`) : distance 19 ou plus. Pas de preuve qu'elles aient été publiées en feed ou en Reel.
+- `stories/S6_j-10.jpg` : distance 22 avec la miniature la plus proche. Non publiée en feed. Les Stories ne sont pas dans Windsor : **son usage en Story reste non vérifié**.
+- **Erreur corrigée :** le carnet citait `photos/mini-coffret-eclat.jpg`, qui n'existe pas. Remplacé par `-eclat-v2.jpg`.
+
 ## Stock et Drive
 - Drive : plus de 200 fichiers image et vidéo en première page. Les 10 vidéos reçues le 11/12 : 6 presque muettes (-61 à -65 dB), 4 avec son.
 - Aucun inventaire des images jamais publiées n'a été fait à ce jour.

@@ -6,7 +6,7 @@ Aucun prix, aucun claim, aucun effet promis. Dates réelles uniquement.
 
 | Jour | Accroche (texte à l'écran) | Visuel | Audit |
 |---|---|---|---|
-| 12/12 · J-5 | « J-5 » / « Pour quelqu'un. » | `photos/mini-coffret-eclat.jpg` | OK |
+| 12/12 · J-5 | « J-5 » / « Pour quelqu'un. » | `photos/mini-coffret-eclat-v2.jpg` (corrigé : `mini-coffret-eclat.jpg` n'existe pas) | OK |
 | 13/12 · J-4 | « J-4 » / « Pour celle qui pense à tout le monde. » | `photos/mini-coffret-douceur.jpg` | OK |
 | 14/12 · J-3 | « J-3 » / « Pour celle dont la peau tire dès les premiers froids. » | `photos/mini-coffret-peau-nette.jpg` | OK (situation décrite avec les mots de la cliente, aucun effet promis) |
 | 15/12 · J-2 | « J-2 » / « Coupé à la main. » | Plan de coupe au fil, rushes Drive `savons-coupes-plan-large-atelier_5350` (son et lumière à vérifier avant emploi) | OK (procédé vérifiable) |
