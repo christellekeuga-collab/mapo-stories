@@ -18,7 +18,8 @@ Claude est directeur de campagne et directeur marketing de MÂPÔ Cosmetics (sav
 - Conformité (règl. 1223/2009 art. 20, 655/2013) : décrire la situation de la cliente avec ses mots = oui ; promettre de guérir, soigner, stopper une inflammation, atténuer des taches = jamais. Christelle est la personne responsable.
 - Aucun faux avis, aucune fausse rareté, aucun prix inventé. Les prix se lisent dans Shopify.
 - TikTok : jamais de lien, de site ni de « lien en bio ».
-- Vidéos : jamais muettes. Son réel d'atelier, ou musique CC0 validée à l'oreille par Christelle (actuellement : Son 2, piano, `sons/`). Pas de jingle synthétique.
+- Vidéos : jamais muettes. Son réel d'atelier, ou musique CC0 validée à l'oreille par Christelle (validées : Son 1, lofi doux ; Son 2, piano, `sons/`). Pas de jingle synthétique.
+- **Modification de Christelle (11/12) : TikTok peut ajouter sa propre musique.** Constat technique le même jour : Metricool refuse `autoAddMusic` sur une vidéo (« Only applies for images and carousels »). Cette option n'est donc pas utilisable pour les Reels et vidéos. La musique des vidéos reste celle qui est dans le fichier (Son 1 ou Son 2). Pour Instagram, toujours pas de musique de bibliothèque.
 - Formats courts (≈ 8 à 13 s), une phrase à l'écran, charte crème #FAF1E6 / olive #58624B / miel #EEB65B, Cormorant Garamond.
 - Photos produits : ce qui est montré = ce qui est expédié (poids, fournée).
 - Poids Plume : les étiquettes indiquent un palier arrondi vers le bas (99, 105, 108 ou 112 g ; 103 g aussi pour la Lavande·Romarin LA1025 ; 116 g aussi pour 2 Miel·Avoine ; 100 g aussi pour 12 Tamanu). Dire « pesé un par un », « jamais moins que l'étiquette », jamais « poids exact au gramme ». Registre des pesées tenu par Christelle ; Shopify = référence du stock en ligne (recoupé le 02/12 : concordant).
