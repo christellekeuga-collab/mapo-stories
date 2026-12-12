@@ -79,3 +79,4 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - **11/12 23 h 48 : R15 programmé sur TikTok seul**, 17/12 à 18 h (id 464619165, uuid 6509354150303711256). **Instagram refusé par Christelle** : la création a été annulée, rien n'est programmé sur Instagram. Ne pas relancer sans sa demande.
 - **11/12 23 h 49 : R15 programmé sur Instagram**, 17/12 à 18 h (id 464620262, uuid -4516056101812745630). Avec TikTok (id 464619165), R15 est maintenant sur les deux réseaux.
 - **11/12 : Story 15/12 v2 préparée**, `campagne/carnet/images/story-15-12-v2.jpg`, action : envoi en message privé. Non programmée, à valider.
+- Story 15/12 v2 : texte remonté à 270–490 px et descendu à 1400–1530 px (zones protégées de l'interface Instagram).
