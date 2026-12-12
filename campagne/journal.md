@@ -80,3 +80,4 @@ Tenu à jour à chaque action. Ne pas répéter une question dont la réponse fi
 - **11/12 23 h 49 : R15 programmé sur Instagram**, 17/12 à 18 h (id 464620262, uuid -4516056101812745630). Avec TikTok (id 464619165), R15 est maintenant sur les deux réseaux.
 - **11/12 : Story 15/12 v2 préparée**, `campagne/carnet/images/story-15-12-v2.jpg`, action : envoi en message privé. Non programmée, à valider.
 - Story 15/12 v2 : texte remonté à 270–490 px et descendu à 1400–1530 px (zones protégées de l'interface Instagram).
+- **12/12 : R16 monté et programmé sur Instagram à 19 h le 12/12** (fichier reels/R16_papier-attend.mp4, V42, Son 1). Ajouté après constat qu'aucun Reel IG n'était prévu le 12/12.

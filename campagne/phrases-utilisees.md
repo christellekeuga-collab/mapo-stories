@@ -34,3 +34,4 @@ Règle : une phrase à l'écran ou une légende ne revient jamais deux fois. Ava
 - « Ce coffret ne sait pas encore pour qui il est. » et fin « Il attend quelqu'un. » : R15 (V37, 8,5 s, non programmé, 11/12)
 - « Une personne te vient déjà en tête ? » : légende R15 (TikTok, 17/12)
 - « Envoyez ça à la personne qui vous vient en tête. » : Story 15/12 v2 (IMG_6126, action : partage en message privé ; non programmé)
+- « Le papier attend encore un peu. » / fin « Ce soir, pour quelqu'un. » : R16 (V42, 12/12, IG 19 h)
