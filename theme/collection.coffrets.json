@@ -1,0 +1,99 @@
+{
+ "sections": {
+  "compose": {
+   "type": "mapo-deux-coffrets",
+   "blocks": {
+    "charbon": {
+     "type": "soap",
+     "settings": {
+      "name": "Charbon",
+      "subtitle": "Bentonite · Tea tree",
+      "image": "shopify://shop_images/charbon_nu_4.jpg",
+      "max_per_box": 3
+     }
+    },
+    "curcuma": {
+     "type": "soap",
+     "settings": {
+      "name": "Curcuma",
+      "subtitle": "Argousier · Réglisse",
+      "image": "shopify://shop_images/20260620_192341.jpg",
+      "max_per_box": 3
+     }
+    },
+    "kokum": {
+     "type": "soap",
+     "settings": {
+      "name": "Kokum",
+      "subtitle": "Aloe vera · Babassu",
+      "image": "shopify://shop_images/20260620_185715_4.jpg",
+      "max_per_box": 3
+     }
+    },
+    "tamanu": {
+     "type": "soap",
+     "settings": {
+      "name": "Tamanu",
+      "subtitle": "Charbon · Eucalyptus",
+      "image": "shopify://shop_images/2F899586-D18E-428E-B8F4-C6925626D7F5_TAMANU_4.png",
+      "max_per_box": 3
+     }
+    },
+    "calendula": {
+     "type": "soap",
+     "settings": {
+      "name": "Calendula",
+      "subtitle": "Camomille · sans parfum",
+      "image": "shopify://shop_images/90839D26-8C9E-49B0-9FF6-19CA5F26B5A7.png",
+      "max_per_box": 3
+     }
+    },
+    "miel": {
+     "type": "soap",
+     "settings": {
+      "name": "Miel & Avoine",
+      "subtitle": "Avoine · Lait de chèvre",
+      "image": "shopify://shop_images/20260623_181430.jpg",
+      "max_per_box": 3
+     }
+    },
+    "lavande": {
+     "type": "soap",
+     "settings": {
+      "name": "Lavande & Romarin",
+      "subtitle": "Romarin · Lait de coco",
+      "image": "shopify://shop_images/20260623_181553.jpg",
+      "max_per_box": 3
+     }
+    },
+    "karite": {
+     "type": "soap",
+     "settings": {
+      "name": "Karité & Coco",
+      "subtitle": "Mangue · Lait de coco",
+      "image": "shopify://shop_images/savon-karit-coco-120g-m-p-cosmetics.png",
+      "max_per_box": 1
+     }
+    }
+   },
+   "block_order": [
+    "charbon",
+    "curcuma",
+    "kokum",
+    "tamanu",
+    "calendula",
+    "miel",
+    "lavande",
+    "karite"
+   ],
+   "settings": {
+    "trio": "coffret-surprise",
+    "rituel": "le-rituel-mapo",
+    "fine_print": "<p>Savons Poids Plume, saponifiés à froid à Sussargues, dans l'Hérault. <a href=\"/products/savon-poids-plume\">Voir les ingrédients de chaque savon</a>.</p>"
+   }
+  }
+ },
+ "order": [
+  "compose"
+ ]
+}
